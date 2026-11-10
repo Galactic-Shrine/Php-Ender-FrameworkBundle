@@ -16,6 +16,10 @@ use GalacticShrine\Ender\TextManager\TextManager;
 use GalacticShrine\Ender\Worker\Worker;
 use GalacticShrine\Ender\Security\Authorization\AuthorizationChecker;
 use GalacticShrine\Ender\Security\Authorization\RolePermissionProvider;
+use GalacticShrine\Ender\Session\SessionManager;
+use GalacticShrine\Ender\Session\Storage\InMemorySessionStorage;
+use GalacticShrine\Ender\Csrf\CsrfTokenManager;
+use GalacticShrine\Ender\Authentication\Password\PasswordHasher;
 
 /** Optional convenience wiring; individual components do not require this bundle. */
 final class FrameworkFactory
@@ -42,6 +46,14 @@ final class FrameworkFactory
         $RolePermissions = new RolePermissionProvider();
         $Services->Set(RolePermissionProvider::class, $RolePermissions);
         $Services->Set(AuthorizationChecker::class, new AuthorizationChecker($RolePermissions));
+        // Default session storage is deliberately in-memory (development only).
+        // Applications must replace it with a durable, concurrency-safe storage.
+        $Services->Set(SessionManager::class, new SessionManager(
+            new InMemorySessionStorage(),
+            GenerateId: static fn (): string => $Identity->Generate()->ToStorageString(),
+        ));
+        $Services->Set(CsrfTokenManager::class, new CsrfTokenManager());
+        $Services->Set(PasswordHasher::class, new PasswordHasher());
         $Runtime->OnTerminate(static fn (Runtime $Runtime) => $Plugins->DisableAll());
 
         return $Runtime;
