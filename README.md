@@ -1,5 +1,3 @@
-# ender/framework-bundle
+# FrameworkBundle
 
-Optional Ender integration service that wires the default GsId factory,
-ConfigRepository and TextManager in a Runtime container. It does not depend
-on Symfony or Twig. See `FrameworkFactory::Create()`.
+Optional wiring for the standard Ender components, including GsId by default, translated messages, Events, Plugins, Messenger, Worker and a deny-by-default Security authorization checker. Applications must configure role/permission providers themselves. This package does not automatically install the SQLite transport.

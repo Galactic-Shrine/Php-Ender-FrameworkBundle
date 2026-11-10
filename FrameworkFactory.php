@@ -14,6 +14,8 @@ use GalacticShrine\Ender\Plugin\PluginManager;
 use GalacticShrine\Ender\Runtime\Runtime;
 use GalacticShrine\Ender\TextManager\TextManager;
 use GalacticShrine\Ender\Worker\Worker;
+use GalacticShrine\Ender\Security\Authorization\AuthorizationChecker;
+use GalacticShrine\Ender\Security\Authorization\RolePermissionProvider;
 
 /** Optional convenience wiring; individual components do not require this bundle. */
 final class FrameworkFactory
@@ -37,6 +39,9 @@ final class FrameworkFactory
         $Services->Set(MessageBus::class, $Messages);
         $Services->Set(EnvelopeFactory::class, new EnvelopeFactory($Identity));
         $Services->Set(Worker::class, new Worker($Messages));
+        $RolePermissions = new RolePermissionProvider();
+        $Services->Set(RolePermissionProvider::class, $RolePermissions);
+        $Services->Set(AuthorizationChecker::class, new AuthorizationChecker($RolePermissions));
         $Runtime->OnTerminate(static fn (Runtime $Runtime) => $Plugins->DisableAll());
 
         return $Runtime;

@@ -19,7 +19,8 @@
     "ender/event-dispatcher": "^0.1",
     "ender/plugins": "^0.1",
     "ender/messenger": "^0.1",
-    "ender/worker": "^0.1"
+    "ender/worker": "^0.1",
+    "ender/security": "^0.1"
   },
   "autoload": {
     "psr-4": {
