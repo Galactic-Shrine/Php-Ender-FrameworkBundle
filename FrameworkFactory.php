@@ -20,6 +20,8 @@ use GalacticShrine\Ender\Session\SessionManager;
 use GalacticShrine\Ender\Session\Storage\InMemorySessionStorage;
 use GalacticShrine\Ender\Csrf\CsrfTokenManager;
 use GalacticShrine\Ender\Authentication\Password\PasswordHasher;
+use GalacticShrine\Ender\RateLimiter\RateLimiter;
+use GalacticShrine\Ender\RateLimiter\Storage\InMemoryAttemptStorage;
 
 /** Optional convenience wiring; individual components do not require this bundle. */
 final class FrameworkFactory
@@ -54,6 +56,8 @@ final class FrameworkFactory
         ));
         $Services->Set(CsrfTokenManager::class, new CsrfTokenManager());
         $Services->Set(PasswordHasher::class, new PasswordHasher());
+        // Development-only default: replace with a shared atomic store for multi-worker deployments.
+        $Services->Set(RateLimiter::class, new RateLimiter(new InMemoryAttemptStorage()));
         $Runtime->OnTerminate(static fn (Runtime $Runtime) => $Plugins->DisableAll());
 
         return $Runtime;
