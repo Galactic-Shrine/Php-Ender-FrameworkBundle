@@ -1,7 +1,13 @@
-<?php
-
-declare(strict_types=1);
-
+<?php declare(strict_types=1);
+/*
+ * This file is part of Ender\FrameworkBundle.
+ *
+ * Copyright (c) Galactic-Shrine <support@galactic-shrine.com> and Contributors
+ *
+ * For the full copyright and license information, please view the LICENSE
+ * file that was distributed with this source code.
+ *
+ */
 namespace GalacticShrine\Ender\FrameworkBundle;
 
 use GalacticShrine\Ender\Bridge\GsId\GsIdFactory;
@@ -23,13 +29,17 @@ use GalacticShrine\Ender\Authentication\Password\PasswordHasher;
 use GalacticShrine\Ender\RateLimiter\RateLimiter;
 use GalacticShrine\Ender\RateLimiter\Storage\InMemoryAttemptStorage;
 
-/** Optional convenience wiring; individual components do not require this bundle. */
-final class FrameworkFactory
-{
-    public static function Create(string $ProjectDirectory, bool $LoadDotenv = true): Runtime
-    {
+/** 
+ * Optional convenience wiring; individual components do not require this bundle.
+ * 
+ * Câblage de commodité facultatif ; les composants individuels ne nécessitent pas ce bundle.
+ */
+final class FrameworkFactory {
+
+    public static function Create(string $ProjectDirectory, bool $LoadDotEnv = true): Runtime {
+
         $Runtime = new Runtime($ProjectDirectory);
-        $Runtime->Boot($LoadDotenv);
+        $Runtime->Boot($LoadDotEnv);
         $Services = $Runtime->Services();
         $Identity = new IdentityManager('gsid');
         $Identity->Register('gsid', new GsIdFactory());
@@ -51,7 +61,7 @@ final class FrameworkFactory
         // Default session storage is deliberately in-memory (development only).
         // Applications must replace it with a durable, concurrency-safe storage.
         $Services->Set(SessionManager::class, new SessionManager(
-            new InMemorySessionStorage(),
+            Storage: new InMemorySessionStorage(),
             GenerateId: static fn (): string => $Identity->Generate()->ToStorageString(),
         ));
         $Services->Set(CsrfTokenManager::class, new CsrfTokenManager());
