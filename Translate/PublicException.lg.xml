@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Akya ayakabisa ku yi kontekstu.</text>
+  <text key="ender.controller.identity_invalid">ID ya awagali, no awagali, no awagali</text>
+  <text key="ender.controller.parameters_unavailable">Akya-akya-akya-akya-akya-akya-akya-akya-akya-akya-akya-akya</text>
+  <text key="ender.controller.service_unavailable">Umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini, umnini</text>
+  <text key="ender.controller.session_unavailable">Kula Kula Kula Kula</text>
+</translations>

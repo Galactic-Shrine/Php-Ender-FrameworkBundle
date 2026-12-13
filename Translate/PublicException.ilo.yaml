@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Ti maysa ket isu ti agtawen iti konteksto."
+ender.controller.identity_invalid: "Agbiruk iti verification ti identity."
+ender.controller.parameters_unavailable: "Agbiruk iti aksyon."
+ender.controller.service_unavailable: "Ti maysa a tulong a pagsasaritaan dagitoy ket ti tulong a pagsasaritaan dagitoy."
+ender.controller.session_unavailable: "Agtawenak idi iti maysa a session."

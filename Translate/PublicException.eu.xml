@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ekintza ez dago testuinguru honetan erabilgarri.</text>
+  <text key="ender.controller.identity_invalid">Ezin izan da uneko identitatea egiaztatu.</text>
+  <text key="ender.controller.parameters_unavailable">Ekintza-ezarpenak ez daude erabilgarri.</text>
+  <text key="ender.controller.service_unavailable">Ekintza honetarako behar den zerbitzua ez dago erabilgarri.</text>
+  <text key="ender.controller.session_unavailable">Ekintza honek saio erabilgarri bat behar du.</text>
+</translations>

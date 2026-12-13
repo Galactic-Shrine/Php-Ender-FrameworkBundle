@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="yo" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.controller.context_missing" xml:space="preserve"><source>The action is not available in this context.</source><target>Ti akọkọ ti akọkọ ti o ba ti o ba ti o ba ni akọkọ ni akọkọ ni akọkọ.</target></trans-unit>
+      <trans-unit id="ender.controller.identity_invalid" xml:space="preserve"><source>The current identity could not be verified.</source><target>Iṣakoso ti o ni ko le ṣeto.</target></trans-unit>
+      <trans-unit id="ender.controller.parameters_unavailable" xml:space="preserve"><source>The action settings are unavailable.</source><target>Iṣakoso ti akọkọ ti wa ni iṣakoso.</target></trans-unit>
+      <trans-unit id="ender.controller.service_unavailable" xml:space="preserve"><source>A service required for this action is unavailable.</source><target>Awọn iṣẹ ti o ti wa ni ibamu ni ibamu ni ibamu.</target></trans-unit>
+      <trans-unit id="ender.controller.session_unavailable" xml:space="preserve"><source>This action requires an available session.</source><target>Ni ibamu ti o ti wa ni ibamu ti o wa ni ibamu.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

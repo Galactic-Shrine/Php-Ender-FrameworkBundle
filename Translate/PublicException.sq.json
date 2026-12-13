@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Veprimi nuk është në dispozicion në këtë kontekst.",
+  "ender.controller.identity_invalid": "Identiteti aktual nuk mund të verifikohet.",
+  "ender.controller.parameters_unavailable": "Rregullimet e veprimit nuk janë në dispozicion.",
+  "ender.controller.service_unavailable": "Një shërbim i kërkuar për këtë veprim nuk është në dispozicion.",
+  "ender.controller.session_unavailable": "Ky veprim kërkon një seancë në dispozicion."
+}

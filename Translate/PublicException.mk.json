@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Акцијата не е достапна во овој контекст.",
+  "ender.controller.identity_invalid": "Сегашната идентитет не може да се потврди.",
+  "ender.controller.parameters_unavailable": "Податоците за дејствување не се достапни.",
+  "ender.controller.service_unavailable": "Услугата потребна за оваа акција не е достапна.",
+  "ender.controller.session_unavailable": "Оваа акција бара достапна сесија."
+}

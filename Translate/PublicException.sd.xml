@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">ان سلسلي ۾ عمل نه آهي.</text>
+  <text key="ender.controller.identity_invalid">هن جي موجودي هويت ثابت نه ٿي.</text>
+  <text key="ender.controller.parameters_unavailable">عملن کي استعمال نه ڪيو ويو آهي.</text>
+  <text key="ender.controller.service_unavailable">ان عمل جي لاءِ مطلوب خدمت نه آهي.</text>
+  <text key="ender.controller.session_unavailable">ان لاءِ موجودہ جلساءَ جي ضرورت آهي.</text>
+</translations>

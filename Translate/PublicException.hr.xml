@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Akcija nije dostupna u tom kontekstu.</text>
+  <text key="ender.controller.identity_invalid">Trenutačna identiteta nije mogla biti provjerena.</text>
+  <text key="ender.controller.parameters_unavailable">Nastavitve djelovanja nisu dostupne.</text>
+  <text key="ender.controller.service_unavailable">Služba potrebna za ovu akciju nije dostupna.</text>
+  <text key="ender.controller.session_unavailable">Ova akcija zahtijeva dostupnu sjednicu.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Tha mi a dèanamh na h-eacon an eacon.</text>
+  <text key="ender.controller.identity_invalid">Tha an identity a tha thu fìor.</text>
+  <text key="ender.controller.parameters_unavailable">Tha mi a dèanamh an action.</text>
+  <text key="ender.controller.service_unavailable">Tha e a tha thu fìor mu dàimh, fìor mu dàimh, fìor mu dàimh.</text>
+  <text key="ender.controller.session_unavailable">Tha sin dìreach lazy.</text>
+</translations>

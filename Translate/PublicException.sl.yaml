@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Ukrepi v zvezi s tem niso na voljo."
+ender.controller.identity_invalid: "Trenutne identitete ni bilo mogoče preveriti."
+ender.controller.parameters_unavailable: "Nastavitve dejanja niso na voljo."
+ender.controller.service_unavailable: "Storitev, potrebna za to dejanje, ni na voljo."
+ender.controller.session_unavailable: "To dejanje zahteva razpoložljivo sejo."

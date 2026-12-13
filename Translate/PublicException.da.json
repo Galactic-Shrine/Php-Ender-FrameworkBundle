@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Aktionen er ikke tilgængelig i denne forbindelse.",
+  "ender.controller.identity_invalid": "Den nuværende identitet kunne ikke verificeres.",
+  "ender.controller.parameters_unavailable": "Handlingsindstillingerne er ikke tilgængelige.",
+  "ender.controller.service_unavailable": "En tjeneste, der kræves til denne handling er ikke tilgængelig.",
+  "ender.controller.session_unavailable": "Denne handling kræver en tilgængelig session."
+}

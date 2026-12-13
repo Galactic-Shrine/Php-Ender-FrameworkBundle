@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">ETENI YA MISENI YA MISENI YA MISENI YA MISENI YA MISENI YA MISENI</text>
+  <text key="ender.controller.identity_invalid">Na na na na na na na na na na na na na na</text>
+  <text key="ender.controller.parameters_unavailable">ETENI YA MISENI YA MISENI YA MISENI YA MISENI YA MISENI</text>
+  <text key="ender.controller.service_unavailable">Posa ya service ya kabambe ya kabambe ya kabambe ya kabambe.</text>
+  <text key="ender.controller.session_unavailable">Taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille ya taille.</text>
+</translations>

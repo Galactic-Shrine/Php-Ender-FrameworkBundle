@@ -1,0 +1,5 @@
+ender.controller.context_missing: "동작은 이 컨텍스트에서 사용할 수 없습니다."
+ender.controller.identity_invalid: "현재 정체성은 확인 될 수 없습니다."
+ender.controller.parameters_unavailable: "동작 설정은 사용할 수 없습니다."
+ender.controller.service_unavailable: "이 행동에 필요한 서비스는 사용할 수 없습니다."
+ender.controller.session_unavailable: "이 작업은 사용할 수 있는 세션이 필요합니다."

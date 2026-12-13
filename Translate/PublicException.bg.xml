@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Действието не е налично в този контекст.</text>
+  <text key="ender.controller.identity_invalid">Настоящата самоличност не може да бъде потвърдена.</text>
+  <text key="ender.controller.parameters_unavailable">Настройките за действие не са достъпни.</text>
+  <text key="ender.controller.service_unavailable">Не е налична услуга, необходима за това действие.</text>
+  <text key="ender.controller.session_unavailable">Това действие изисква свободна сесия.</text>
+</translations>

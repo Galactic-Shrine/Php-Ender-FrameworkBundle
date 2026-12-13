@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="tl" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.controller.context_missing" xml:space="preserve"><source>The action is not available in this context.</source><target>Ang pagkilos ay hindi makukuha sa kontekstong ito.</target></trans-unit>
+      <trans-unit id="ender.controller.identity_invalid" xml:space="preserve"><source>The current identity could not be verified.</source><target>Ang kasalukuyang pagkakakilanlan ay hindi mapatunayan.</target></trans-unit>
+      <trans-unit id="ender.controller.parameters_unavailable" xml:space="preserve"><source>The action settings are unavailable.</source><target>Ang mga aksyon ay hindi maaaring makuha.</target></trans-unit>
+      <trans-unit id="ender.controller.service_unavailable" xml:space="preserve"><source>A service required for this action is unavailable.</source><target>Ang paglilingkod na kinakailangan para sa pagkilos na ito ay hindi maaaring makuha.</target></trans-unit>
+      <trans-unit id="ender.controller.session_unavailable" xml:space="preserve"><source>This action requires an available session.</source><target>Ang pagkilos na ito ay nangangailangan ng isang sesyon.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

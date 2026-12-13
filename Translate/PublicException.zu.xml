@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ukukhanyisa isikhanyisa ku-this kontekst.</text>
+  <text key="ender.controller.identity_invalid">Ukuhlolwa kwe-Identification ye-Identification ye-Identification ye-Identification.</text>
+  <text key="ender.controller.parameters_unavailable">Ukukhanyisa ukhuseleko ukhuseleko.</text>
+  <text key="ender.controller.service_unavailable">Umkhakha yokuthunyelwa ku-to-action ayikuthunyelwa.</text>
+  <text key="ender.controller.session_unavailable">Ukukhangisa ukukhangisa ukukhangisa ukukhangisa.</text>
+</translations>

@@ -1,0 +1,5 @@
+ender.controller.context_missing: "د عمل په دې زمینه کې د دستیاب نه دي."
+ender.controller.identity_invalid: "د موجودي هویت د تصدیق نه شي."
+ender.controller.parameters_unavailable: "د اکشن تنظیمونه نه ده."
+ender.controller.service_unavailable: "د دې عمل لپاره اړتیا د خدمت نه ده."
+ender.controller.session_unavailable: "د دې عمل لپاره د موجودو جلسه اړتیا لري."

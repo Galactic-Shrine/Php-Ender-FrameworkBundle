@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Bu səhifə mövcud deyil."
+ender.controller.identity_invalid: "cari şəxs təqdim edilə bilər."
+ender.controller.parameters_unavailable: "Proqram parametrləri mövcuddur."
+ender.controller.service_unavailable: "Bu fəaliyyət üçün lazım olan xidmət deyil."
+ender.controller.session_unavailable: "Bu fəaliyyət mövcud bir sessiya edir."

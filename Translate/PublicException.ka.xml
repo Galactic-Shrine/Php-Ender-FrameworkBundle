@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">პროექტის გამოცდილება ამ პროცესში არ არსებობს.</text>
+  <text key="ender.controller.identity_invalid">არასოდეს შეგიძლიათ გააკეთოთ ნებისმიერ სიცოცხლეს.</text>
+  <text key="ender.controller.parameters_unavailable">პრობლემები არასოდეს შეგიძლიათ გააკეთოთ.</text>
+  <text key="ender.controller.service_unavailable">ამ პრობლემისათვის საჭირო სისტემა არ არის გამოყენებული.</text>
+  <text key="ender.controller.session_unavailable">გამოგზავნილია: 16 May 2018, 14:44 #517617 · პროფილი · პირადი მიმოწერა · ჩატი · ელფოსტა</text>
+</translations>

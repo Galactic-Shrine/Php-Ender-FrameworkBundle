@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Такая віза не можа быць прадоўжана.",
+  "ender.controller.identity_invalid": "Сённяшняе ідэнтыфікацыя не можа быць апраўдана.",
+  "ender.controller.parameters_unavailable": "Аперацыйныя настройкі не даступныя.",
+  "ender.controller.service_unavailable": "Такая віза не можа быць прадоўжана.",
+  "ender.controller.session_unavailable": "Для таго, каб зрабіць гэта, трэба быць даступным сеансам."
+}

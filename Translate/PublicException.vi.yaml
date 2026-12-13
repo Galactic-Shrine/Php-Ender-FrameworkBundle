@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Hành động không có trong trường hợp này."
+ender.controller.identity_invalid: "Không thể xác minh danh tính hiện thời."
+ender.controller.parameters_unavailable: "Thiết lập hành động không sẵn sàng."
+ender.controller.service_unavailable: "Một dịch vụ cần thiết cho hành động này không sẵn sàng."
+ender.controller.session_unavailable: "Hành động này đòi hỏi một phiên chạy sẵn sàng."

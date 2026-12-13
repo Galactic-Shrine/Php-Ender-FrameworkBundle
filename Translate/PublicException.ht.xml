@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Yon aksyon pa disponib nan konte sa a.</text>
+  <text key="ender.controller.identity_invalid">Isit la anvan se pa ka vize.</text>
+  <text key="ender.controller.parameters_unavailable">Sèt aksyon yo pa disponib.</text>
+  <text key="ender.controller.service_unavailable">Yon sèvis bezwen pou akò sa a se pa disponib.</text>
+  <text key="ender.controller.session_unavailable">Nan akò sa a, bezwen yon sesyon disponib.</text>
+</translations>

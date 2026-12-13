@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ</text>
+  <text key="ender.controller.identity_invalid">အဆိုပါ current identity ကိုသတ်မှတ်နိုင်ပါတယ်.</text>
+  <text key="ender.controller.parameters_unavailable">အခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြားအခြား</text>
+  <text key="ender.controller.service_unavailable">အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ အဆိုပါ</text>
+  <text key="ender.controller.session_unavailable">အဆိုပါအစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်အစီအစဉ်</text>
+</translations>

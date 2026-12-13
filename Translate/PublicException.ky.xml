@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Бул контекстте иш-аракет жок.</text>
+  <text key="ender.controller.identity_invalid">Учурдагы идентификацияны текшерүү мүмкүн эмес болчу.</text>
+  <text key="ender.controller.parameters_unavailable">Иш-аракеттердин чөйрөсү жок.</text>
+  <text key="ender.controller.service_unavailable">Бул иш-аракет үчүн зарыл болгон кызмат жеткиликтүү эмес.</text>
+  <text key="ender.controller.session_unavailable">Бул иш-аракет үчүн жеткиликтүү сессия талап кылынат.</text>
+</translations>

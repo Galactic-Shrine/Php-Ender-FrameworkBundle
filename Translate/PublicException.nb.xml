@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Handlingen er ikke tilgjengelig i denne sammenheng.</text>
+  <text key="ender.controller.identity_invalid">Den nåværende identiteten kan ikke verifiseres.</text>
+  <text key="ender.controller.parameters_unavailable">Handlingsinnstillingene er ikke tilgjengelige.</text>
+  <text key="ender.controller.service_unavailable">En tjeneste som kreves for denne handlingen er utilgjengelig.</text>
+  <text key="ender.controller.session_unavailable">Denne handlingen krever en tilgjengelig økt.</text>
+</translations>

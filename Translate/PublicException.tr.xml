@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Eylem bu bağlamda mevcut değildir.</text>
+  <text key="ender.controller.identity_invalid">Mevcut kimlik doğrulanamazdı.</text>
+  <text key="ender.controller.parameters_unavailable">Eylem ayarları mevcut değildir.</text>
+  <text key="ender.controller.service_unavailable">Bu eylem için gerekli bir hizmet mevcut değildir.</text>
+  <text key="ender.controller.session_unavailable">Bu eylem mevcut bir seans gerektirir.</text>
+</translations>

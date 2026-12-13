@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Қаланың ең айқын көргенде бұл идеяны не айтылады.</text>
+  <text key="ender.controller.identity_invalid">Ауыздан тұрақтанды іс-әрекеттің дамуында іс-әрекеттің дамуында іс-әрекеттің дамуында іс.</text>
+  <text key="ender.controller.parameters_unavailable">Ауымдастылық мерзімі бар.</text>
+  <text key="ender.controller.service_unavailable">Қатысушылардың көптеген жылдар бойы жасайды.</text>
+  <text key="ender.controller.session_unavailable">Қазіргі таңда бүкіл бүкіл бүкіл бүкіл бүкіл бүкіл бүкіл бүкіл бүкіл бүкіл.</text>
+</translations>

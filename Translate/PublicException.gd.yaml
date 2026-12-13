@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Tha mi a dèanamh na h-eacon an eacon."
+ender.controller.identity_invalid: "Tha an identity a tha thu fìor."
+ender.controller.parameters_unavailable: "Tha mi a dèanamh an action."
+ender.controller.service_unavailable: "Tha e a tha thu fìor mu dàimh, fìor mu dàimh, fìor mu dàimh."
+ender.controller.session_unavailable: "Tha sin dìreach lazy."

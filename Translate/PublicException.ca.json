@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "L' acció no està disponible en aquest context.",
+  "ender.controller.identity_invalid": "No s' ha pogut verificar la identitat actual.",
+  "ender.controller.parameters_unavailable": "Els paràmetres d' acció no estan disponibles.",
+  "ender.controller.service_unavailable": "Cal un servei per a aquesta acció no està disponible.",
+  "ender.controller.session_unavailable": "Aquesta acció requereix una sessió disponible."
+}

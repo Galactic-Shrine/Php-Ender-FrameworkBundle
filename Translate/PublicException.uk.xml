@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Акція не доступна в цьому контексті.</text>
+  <text key="ender.controller.identity_invalid">поточна ідентичність не може бути перевірена.</text>
+  <text key="ender.controller.parameters_unavailable">Параметри дії недоступні.</text>
+  <text key="ender.controller.service_unavailable">Послуга, необхідна для цієї дії, недоступна.</text>
+  <text key="ender.controller.session_unavailable">Ця дія вимагає можливого сеансу.</text>
+</translations>

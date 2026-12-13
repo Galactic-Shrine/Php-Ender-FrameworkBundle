@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Tsy azo jerena amin'ity fifanarahana ity ny fampiharana.",
+  "ender.controller.identity_invalid": "Tsy azo antoka ny fahamarinana ankehitriny.",
+  "ender.controller.parameters_unavailable": "Ny fametrahana ny asa dia tsy azo atao.",
+  "ender.controller.service_unavailable": "Ny tolotra ilaina amin'ity dingana ity dia tsy azo jerena.",
+  "ender.controller.session_unavailable": "Ity dingana ity dia mila fihaonana azo jerena."
+}

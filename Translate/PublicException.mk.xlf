@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="mk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.controller.context_missing" xml:space="preserve"><source>The action is not available in this context.</source><target>Акцијата не е достапна во овој контекст.</target></trans-unit>
+      <trans-unit id="ender.controller.identity_invalid" xml:space="preserve"><source>The current identity could not be verified.</source><target>Сегашната идентитет не може да се потврди.</target></trans-unit>
+      <trans-unit id="ender.controller.parameters_unavailable" xml:space="preserve"><source>The action settings are unavailable.</source><target>Податоците за дејствување не се достапни.</target></trans-unit>
+      <trans-unit id="ender.controller.service_unavailable" xml:space="preserve"><source>A service required for this action is unavailable.</source><target>Услугата потребна за оваа акција не е достапна.</target></trans-unit>
+      <trans-unit id="ender.controller.session_unavailable" xml:space="preserve"><source>This action requires an available session.</source><target>Оваа акција бара достапна сесија.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

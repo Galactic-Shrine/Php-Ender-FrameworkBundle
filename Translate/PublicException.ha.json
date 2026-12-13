@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Wannan aiki ne mai amfani a cikin wannan karfe.",
+  "ender.controller.identity_invalid": "The current identity ne iya sauri.",
+  "ender.controller.parameters_unavailable": "Tsarin aiki ne mai amfani.",
+  "ender.controller.service_unavailable": "The service required for this action ne mai amfani.",
+  "ender.controller.session_unavailable": "Wannan aiki za ka iya sa'an da aka sa'an."
+}

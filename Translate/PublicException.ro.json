@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Acțiunea nu este disponibilă în acest context.",
+  "ender.controller.identity_invalid": "Identitatea actuală nu a putut fi verificată.",
+  "ender.controller.parameters_unavailable": "Setările de acțiune nu sunt disponibile.",
+  "ender.controller.service_unavailable": "Nu este disponibil un serviciu necesar pentru această acțiune.",
+  "ender.controller.session_unavailable": "Această acţiune necesită o sesiune disponibilă."
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Bu kontekstda aktiviyizdir.</text>
+  <text key="ender.controller.identity_invalid">Tarix identity bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan</text>
+  <text key="ender.controller.parameters_unavailable">Aksiyatlar ayatlar yetimdir.</text>
+  <text key="ender.controller.service_unavailable">Bu aktivizmin için gerekli bir servis yetmaydi.</text>
+  <text key="ender.controller.session_unavailable">Bu aktiviyiz o‘ziz o‘ziz o‘ziz o‘ziz o‘ziz.</text>
+</translations>

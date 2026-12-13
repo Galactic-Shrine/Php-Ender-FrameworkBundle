@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ukusetyenziswa kwisithambiso yayo.</text>
+  <text key="ender.controller.identity_invalid">Uhlobo lokugqibela yokubhalisa.</text>
+  <text key="ender.controller.parameters_unavailable">Ukusetyenziswa kwe-actions ayikwazi.</text>
+  <text key="ender.controller.service_unavailable">I-service ye-actions ye-actions ye-actions ye-actions ye-actions ye-actions ye-actions ye-actions ye-actions ye-actions</text>
+  <text key="ender.controller.session_unavailable">Ukusebenza kufuneka isisebenzisana.</text>
+</translations>

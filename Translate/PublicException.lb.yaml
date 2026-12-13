@@ -1,0 +1,5 @@
+ender.controller.context_missing: "D'Aktioun ass an dësem Kontext nicht verfügbar."
+ender.controller.identity_invalid: "Déi aktuell Identitéit kann net verifizéiert ginn."
+ender.controller.parameters_unavailable: "D'Aktionsinstellungen sinn nicht verfügbar."
+ender.controller.service_unavailable: "D'Service fir dës Aktioun ass un verfügbar."
+ender.controller.session_unavailable: "Dës Aktioun erfordert eng verfügbare Session."

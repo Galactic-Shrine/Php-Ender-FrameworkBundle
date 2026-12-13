@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Níl an ghníomhaíocht ar fáil sa chomhthéacs seo.</text>
+  <text key="ender.controller.identity_invalid">Níorbh fhéidir an t-aitheantas reatha a fhíorú.</text>
+  <text key="ender.controller.parameters_unavailable">Níl na socruithe gníomhaíochta ar fáil.</text>
+  <text key="ender.controller.service_unavailable">Níl seirbhís a theastaíonn don ghníomhaíocht seo ar fáil.</text>
+  <text key="ender.controller.session_unavailable">Éilíonn an gníomh seo seisiún ar fáil.</text>
+</translations>

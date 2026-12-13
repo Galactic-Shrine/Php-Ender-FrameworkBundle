@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="da" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.controller.context_missing" xml:space="preserve"><source>The action is not available in this context.</source><target>Aktionen er ikke tilgængelig i denne forbindelse.</target></trans-unit>
+      <trans-unit id="ender.controller.identity_invalid" xml:space="preserve"><source>The current identity could not be verified.</source><target>Den nuværende identitet kunne ikke verificeres.</target></trans-unit>
+      <trans-unit id="ender.controller.parameters_unavailable" xml:space="preserve"><source>The action settings are unavailable.</source><target>Handlingsindstillingerne er ikke tilgængelige.</target></trans-unit>
+      <trans-unit id="ender.controller.service_unavailable" xml:space="preserve"><source>A service required for this action is unavailable.</source><target>En tjeneste, der kræves til denne handling er ikke tilgængelig.</target></trans-unit>
+      <trans-unit id="ender.controller.session_unavailable" xml:space="preserve"><source>This action requires an available session.</source><target>Denne handling kræver en tilgængelig session.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

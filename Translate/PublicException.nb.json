@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Handlingen er ikke tilgjengelig i denne sammenheng.",
+  "ender.controller.identity_invalid": "Den nåværende identiteten kan ikke verifiseres.",
+  "ender.controller.parameters_unavailable": "Handlingsinnstillingene er ikke tilgjengelige.",
+  "ender.controller.service_unavailable": "En tjeneste som kreves for denne handlingen er utilgjengelig.",
+  "ender.controller.session_unavailable": "Denne handlingen krever en tilgjengelig økt."
+}

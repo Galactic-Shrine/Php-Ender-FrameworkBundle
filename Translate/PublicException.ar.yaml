@@ -1,0 +1,5 @@
+ender.controller.context_missing: "وليس الإجراء متاحاً في هذا السياق."
+ender.controller.identity_invalid: "ولا يمكن التحقق من الهوية الحالية."
+ender.controller.parameters_unavailable: "غير متاحة لإطارات العمل."
+ender.controller.service_unavailable: "ولا توجد خدمة مطلوبة لهذا العمل."
+ender.controller.session_unavailable: "ويتطلب هذا الإجراء عقد دورة متاحة."

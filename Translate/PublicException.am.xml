@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">ይህ ክወና በይነገጽ ውስጥ ይሰጣል.</text>
+  <text key="ender.controller.identity_invalid">የሙዚቃ ስሜት ማረጋገጥ አይችልም.</text>
+  <text key="ender.controller.parameters_unavailable">የኃይል መቆጣጠሪያዎች ማግኘት አይችልም.</text>
+  <text key="ender.controller.service_unavailable">የንግድ ለማግኘት የሚፈልጉ አገልግሎት አይችልም.</text>
+  <text key="ender.controller.session_unavailable">ይህ መጋቢት አንድ መጋቢት መጋቢት ያስፈልጋል.</text>
+</translations>

@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Акція не доступна в цьому контексті.",
+  "ender.controller.identity_invalid": "поточна ідентичність не може бути перевірена.",
+  "ender.controller.parameters_unavailable": "Параметри дії недоступні.",
+  "ender.controller.service_unavailable": "Послуга, необхідна для цієї дії, недоступна.",
+  "ender.controller.session_unavailable": "Ця дія вимагає можливого сеансу."
+}

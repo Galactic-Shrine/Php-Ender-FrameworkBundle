@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Tindakan tersebut tidak tersedia dalam konteks ini.",
+  "ender.controller.identity_invalid": "Identitas saat ini tidak dapat diverifikasi.",
+  "ender.controller.parameters_unavailable": "setting aksi tidak tersedia.",
+  "ender.controller.service_unavailable": "Layanan yang diperlukan untuk aksi ini tidak tersedia.",
+  "ender.controller.session_unavailable": "Tindakan ini membutuhkan sesi yang tersedia."
+}

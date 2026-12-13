@@ -1,0 +1,5 @@
+ender.controller.context_missing: "De actie is in dit verband niet beschikbaar."
+ender.controller.identity_invalid: "De huidige identiteit kon niet worden geverifieerd."
+ender.controller.parameters_unavailable: "De actie-instellingen zijn niet beschikbaar."
+ender.controller.service_unavailable: "Een dienst die nodig is voor deze actie is niet beschikbaar."
+ender.controller.session_unavailable: "Deze actie vereist een beschikbare sessie."

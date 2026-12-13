@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ukrepi v zvezi s tem niso na voljo.</text>
+  <text key="ender.controller.identity_invalid">Trenutne identitete ni bilo mogoče preveriti.</text>
+  <text key="ender.controller.parameters_unavailable">Nastavitve dejanja niso na voljo.</text>
+  <text key="ender.controller.service_unavailable">Storitev, potrebna za to dejanje, ni na voljo.</text>
+  <text key="ender.controller.session_unavailable">To dejanje zahteva razpoložljivo sejo.</text>
+</translations>

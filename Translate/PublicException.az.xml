@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Bu səhifə mövcud deyil.</text>
+  <text key="ender.controller.identity_invalid">cari şəxs təqdim edilə bilər.</text>
+  <text key="ender.controller.parameters_unavailable">Proqram parametrləri mövcuddur.</text>
+  <text key="ender.controller.service_unavailable">Bu fəaliyyət üçün lazım olan xidmət deyil.</text>
+  <text key="ender.controller.session_unavailable">Bu fəaliyyət mövcud bir sessiya edir.</text>
+</translations>

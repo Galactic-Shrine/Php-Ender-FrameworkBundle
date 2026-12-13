@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">ការធ្វើដំណើរនេះមិនអាចរកបាននៅលើគោលការណ៍នេះ។</text>
+  <text key="ender.controller.identity_invalid">សាកលវិទ្យាល័យនេះមិនអាចរកបានដើម្បីបញ្ជាក់សាកលវិទ្យាល័យនេះ។</text>
+  <text key="ender.controller.parameters_unavailable">ប្រព័ន្ធប្រតិបត្តិការមិនអាចរកបាន។</text>
+  <text key="ender.controller.service_unavailable">ការសេវាកម្មដែលត្រូវការសម្រាប់ការធ្វើដំណើរនេះមិនអាចរកបាន។</text>
+  <text key="ender.controller.session_unavailable">ការធ្វើដំណើរនេះគួរតែមានការធ្វើដំណើរដែលអាចរកបាន។</text>
+</translations>

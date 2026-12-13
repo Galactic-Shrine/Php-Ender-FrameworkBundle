@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ákvarðanir eru ekki til staðar í þessum kontextum.</text>
+  <text key="ender.controller.identity_invalid">Núverandi einstaklingur er ekki hægt að staðfesta.</text>
+  <text key="ender.controller.parameters_unavailable">Áætlanir um aðgerðir eru ekki til staðar.</text>
+  <text key="ender.controller.service_unavailable">Þjónust sem er nauðsynlegt fyrir þessa aðgerða er ekki til staðar.</text>
+  <text key="ender.controller.session_unavailable">Þessar aðgerðir krefjast áætlað sammála.</text>
+</translations>

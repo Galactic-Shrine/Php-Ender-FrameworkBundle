@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">ഈ സാഹചര്യത്തില് നടപടി ലഭ്യമല്ല.</text>
+  <text key="ender.controller.identity_invalid">ഇപ്പോഴത്തെ സ്വകാര്യത പരിശോധിക്കാനാവില്ല.</text>
+  <text key="ender.controller.parameters_unavailable">നടപടികൾ ലഭ്യമല്ല.</text>
+  <text key="ender.controller.service_unavailable">ഈ പ്രവർത്തനത്തിന് ആവശ്യമായ സേവനം ലഭ്യമല്ല.</text>
+  <text key="ender.controller.session_unavailable">ഈ നടപടികള് ക്ക് ലഭ്യമായ ഒരു സെൻസസ് ആവശ്യമാണ്.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">このコンテキストでは、アクションは利用できません。</text>
+  <text key="ender.controller.identity_invalid">現在のアイデンティティは検証できませんでした。</text>
+  <text key="ender.controller.parameters_unavailable">アクションの設定は利用できません。</text>
+  <text key="ender.controller.service_unavailable">このアクションに必要なサービスは利用できません。</text>
+  <text key="ender.controller.session_unavailable">このアクションは、利用可能なセッションが必要です。</text>
+</translations>

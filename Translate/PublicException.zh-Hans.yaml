@@ -1,0 +1,5 @@
+ender.controller.context_missing: "在这方面,无法采取这一行动。"
+ender.controller.identity_invalid: "无法验证当前身份。"
+ender.controller.parameters_unavailable: "动作设置不可用。"
+ender.controller.service_unavailable: "此项行动所需的服务不可用。"
+ender.controller.session_unavailable: "这一行动需要有一个可用的会议。"

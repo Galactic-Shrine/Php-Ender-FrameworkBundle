@@ -1,0 +1,5 @@
+ender.controller.context_missing: "این اقدام در این زمینه موجود نیست."
+ender.controller.identity_invalid: "هویت فعلی را نمی توان تایید کرد."
+ender.controller.parameters_unavailable: "تنظیمات عمل در دسترس نیست."
+ender.controller.service_unavailable: "خدماتی که برای این اقدام لازم است در دسترس نیست."
+ender.controller.session_unavailable: "این اقدام نیازمند یک جلسه در دسترس است."

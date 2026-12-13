@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Hatua hii haipatikani katika muktadha huu."
+ender.controller.identity_invalid: "Utambulisho wa sasa haukuweza kuthibitishwa."
+ender.controller.parameters_unavailable: "Mipangilio ya utendaji haiwezi kupatikana."
+ender.controller.service_unavailable: "Huduma inayohitajika kwa ajili ya hatua hii haipatikani."
+ender.controller.session_unavailable: "Hatua hii inahitaji kikao cha dharura."

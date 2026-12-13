@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Η δράση δεν είναι διαθέσιμη στο πλαίσιο αυτό."
+ender.controller.identity_invalid: "Η τρέχουσα ταυτότητα δεν ήταν δυνατόν να επαληθευτεί."
+ender.controller.parameters_unavailable: "Οι ρυθμίσεις ενέργειας δεν είναι διαθέσιμες."
+ender.controller.service_unavailable: "Μια υπηρεσία που απαιτείται για την ενέργεια αυτή δεν είναι διαθέσιμη."
+ender.controller.session_unavailable: "Αυτή η ενέργεια απαιτεί μια διαθέσιμη συνεδρία."

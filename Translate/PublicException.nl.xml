@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">De actie is in dit verband niet beschikbaar.</text>
+  <text key="ender.controller.identity_invalid">De huidige identiteit kon niet worden geverifieerd.</text>
+  <text key="ender.controller.parameters_unavailable">De actie-instellingen zijn niet beschikbaar.</text>
+  <text key="ender.controller.service_unavailable">Een dienst die nodig is voor deze actie is niet beschikbaar.</text>
+  <text key="ender.controller.session_unavailable">Deze actie vereist een beschikbare sessie.</text>
+</translations>

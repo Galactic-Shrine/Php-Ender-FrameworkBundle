@@ -1,0 +1,5 @@
+ender.controller.context_missing: "La acción no está disponible en este contexto."
+ender.controller.identity_invalid: "No se puede verificar la identidad actual."
+ender.controller.parameters_unavailable: "Los ajustes de acción no están disponibles."
+ender.controller.service_unavailable: "No se dispone de un servicio necesario para esta acción."
+ender.controller.session_unavailable: "Esta acción requiere un período de sesiones disponible."

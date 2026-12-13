@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">אין די מעשה אין די מעשה אין די מעשה.</text>
+  <text key="ender.controller.identity_invalid">אין די אינטליגנציה אין די אינטליגנציה.</text>
+  <text key="ender.controller.parameters_unavailable">אין די אקטע סעיפים.</text>
+  <text key="ender.controller.service_unavailable">די שירות שנדרש פֿאַר דעם פעולת איז לא זמין.</text>
+  <text key="ender.controller.session_unavailable">די ישיבה איז זקוק צו ישיבה.</text>
+</translations>

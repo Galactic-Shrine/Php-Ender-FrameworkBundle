@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Meede ei ole selles kontekstis kättesaadav.</text>
+  <text key="ender.controller.identity_invalid">Praegust identiteeti ei olnud võimalik kontrollida.</text>
+  <text key="ender.controller.parameters_unavailable">Tegevuse seadistused ei ole saadaval.</text>
+  <text key="ender.controller.service_unavailable">Selle toimingu jaoks vajalik teenus ei ole kättesaadav.</text>
+  <text key="ender.controller.session_unavailable">See tegevus nõuab saadaolevat seanssi.</text>
+</translations>

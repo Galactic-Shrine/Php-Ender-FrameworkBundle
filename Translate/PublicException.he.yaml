@@ -1,0 +1,5 @@
+ender.controller.context_missing: "הפעולה אינה זמינה בהקשר זה."
+ender.controller.identity_invalid: "לא ניתן לאמת את הזהות הנוכחית."
+ender.controller.parameters_unavailable: "הגדרות הפעולה אינן זמינות."
+ender.controller.service_unavailable: "שירות נדרש לפעולה זו אינו זמין."
+ender.controller.session_unavailable: "פעולה זו דורשת ישיבה זמינה."

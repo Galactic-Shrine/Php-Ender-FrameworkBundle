@@ -1,0 +1,5 @@
+ender.controller.context_missing: "මෙම ක් රියාවලිය මෙම ප් රතිඵලයේ ලබා ගත නොහැකිය."
+ender.controller.identity_invalid: "මේ තත්ත්වය තහවුරු කළ නොහැකිය."
+ender.controller.parameters_unavailable: "ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක නොවේ."
+ender.controller.service_unavailable: "මෙම ක් රියාවලිය සඳහා අවශ්ය සේවාවක් ලබා ගත නොහැකි වේ."
+ender.controller.session_unavailable: "මෙම ක් රියාවලිය සඳහා අවශ්ය සමුළුවක් ලබා ගත හැකිය."

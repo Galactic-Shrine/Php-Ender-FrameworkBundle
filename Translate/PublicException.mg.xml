@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Tsy azo jerena amin&#x27;ity fifanarahana ity ny fampiharana.</text>
+  <text key="ender.controller.identity_invalid">Tsy azo antoka ny fahamarinana ankehitriny.</text>
+  <text key="ender.controller.parameters_unavailable">Ny fametrahana ny asa dia tsy azo atao.</text>
+  <text key="ender.controller.service_unavailable">Ny tolotra ilaina amin&#x27;ity dingana ity dia tsy azo jerena.</text>
+  <text key="ender.controller.session_unavailable">Ity dingana ity dia mila fihaonana azo jerena.</text>
+</translations>

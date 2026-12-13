@@ -1,0 +1,5 @@
+ender.controller.context_missing: "तर, कार्य यहाँको उपलब्ध छैन ।"
+ender.controller.identity_invalid: "वर्तमानको पहचान सत्यापित हुन सकेको छैन ।"
+ender.controller.parameters_unavailable: "गतिविधिको व्यवस्था उपलब्ध छैन ।"
+ender.controller.service_unavailable: "यसकारण आवश्यक सेवा उपलब्ध छैन ।"
+ender.controller.session_unavailable: "यसका लागि उपलब्ध बैठकको आवश्यकता छ ।"

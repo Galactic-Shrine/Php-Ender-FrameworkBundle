@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">ਇਹ ਸਹਾਇਤਾ ਇਸ ਸੰਪਰਕ ਵਿੱਚ ਉਪਲੱਬਧ ਨਹੀਂ ਹੈ.</text>
+  <text key="ender.controller.identity_invalid">ਨਹੀ ਹੈ, ਜੋ ਕਿ ਨਹੀ ਹੈ, ਜੋ ਕਿ ਨਹੀ ਹੈ, ਜੋ ਕਿ ਨਹੀ ਹੈ.</text>
+  <text key="ender.controller.parameters_unavailable">ਕਾਰਵਾਈ ਸਿਸਟਮ ਉਪਲੱਬਧ ਹਨ.</text>
+  <text key="ender.controller.service_unavailable">ਇਹ ਕਾਰਵਾਈ ਕਰਨ ਲਈ ਲੋੜ ਹੈ ਸੇਵਾ ਨੂੰ ਉਪਲੱਬਧ ਨਹੀਂ ਹੈ.</text>
+  <text key="ender.controller.session_unavailable">ਇਹ ਕਾਰਵਾਈ ਕਰਨ ਲਈ ਇੱਕ ਉਪਲੱਬਧ ਸਿਸਟਮ ਦੀ ਲੋੜ ਹੈ.</text>
+</translations>

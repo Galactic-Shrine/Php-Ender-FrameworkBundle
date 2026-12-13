@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Toimia ei voida toteuttaa tässä yhteydessä.",
+  "ender.controller.identity_invalid": "Nykyistä henkilöllisyyttä ei voitu varmistaa.",
+  "ender.controller.parameters_unavailable": "Toiminta-asetuksia ei ole saatavilla.",
+  "ender.controller.service_unavailable": "Tähän toimeen tarvittavaa palvelua ei ole saatavilla.",
+  "ender.controller.session_unavailable": "Tämä toiminta edellyttää käytettävissä olevaa istuntoa."
+}

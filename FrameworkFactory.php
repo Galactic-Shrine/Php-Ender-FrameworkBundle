@@ -12,10 +12,10 @@ namespace GalacticShrine\Ender\FrameworkBundle;
 use GalacticShrine\Ender\Bridge\GsId\GsIdFactory;
 use GalacticShrine\Ender\Config\ConfigRepository;
 use GalacticShrine\Ender\EventDispatcher\EventDispatcher;
+use GalacticShrine\Ender\ExceptionBundle\ExceptionCatalog;
 use GalacticShrine\Ender\Identity\IdentityManager;
 use GalacticShrine\Ender\Messenger\EnvelopeFactory;
 use GalacticShrine\Ender\Messenger\MessageBus;
-use GalacticShrine\Ender\Plugin\PluginManager;
 use GalacticShrine\Ender\Runtime\Runtime;
 use GalacticShrine\Ender\TextManager\TextManager;
 use GalacticShrine\Ender\Worker\Worker;
@@ -44,13 +44,13 @@ final class FrameworkFactory {
         $Identity->Register('gsid', new GsIdFactory());
         $Events = new EventDispatcher();
         $Messages = new MessageBus();
-        $Plugins = new PluginManager($Services, $Events);
 
         $Services->Set(IdentityManager::class, $Identity);
         $Services->Set(ConfigRepository::class, new ConfigRepository());
-        $Services->Set(TextManager::class, new TextManager());
+        $Texts = new TextManager();
+        ExceptionCatalog::populate($Texts);
+        $Services->Set(TextManager::class, $Texts);
         $Services->Set(EventDispatcher::class, $Events);
-        $Services->Set(PluginManager::class, $Plugins);
         $Services->Set(MessageBus::class, $Messages);
         $Services->Set(EnvelopeFactory::class, new EnvelopeFactory($Identity));
         $Services->Set(Worker::class, new Worker($Messages));
@@ -67,7 +67,6 @@ final class FrameworkFactory {
         $Services->Set(PasswordHasher::class, new PasswordHasher());
         // Development-only default: replace with a shared atomic store for multi-worker deployments.
         $Services->Set(RateLimiter::class, new RateLimiter(new InMemoryAttemptStorage()));
-        $Runtime->OnTerminate(static fn (Runtime $Runtime) => $Plugins->DisableAll());
 
         return $Runtime;
     }

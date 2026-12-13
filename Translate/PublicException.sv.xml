@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Åtgärden finns inte i detta sammanhang.</text>
+  <text key="ender.controller.identity_invalid">Den nuvarande identiteten kunde inte verifieras.</text>
+  <text key="ender.controller.parameters_unavailable">Åtgärdsinställningarna är inte tillgängliga.</text>
+  <text key="ender.controller.service_unavailable">En tjänst som krävs för denna åtgärd är otillgänglig.</text>
+  <text key="ender.controller.session_unavailable">Denna åtgärd kräver en tillgänglig session.</text>
+</translations>

@@ -1,0 +1,5 @@
+ender.controller.context_missing: "การกระทําที่ไม่สามารถใช้ได้ในบริบทนี้"
+ender.controller.identity_invalid: "ไม่สามารถตรวจสอบการแสดงตัวปัจจุบันได้"
+ender.controller.parameters_unavailable: "ไม่สามารถตั้งค่าการกระทําได้"
+ender.controller.service_unavailable: "ไม่สามารถเรียกบริการสําหรับการกระทํานี้ได้"
+ender.controller.session_unavailable: "การกระทํานี้ต้องการวาระการใช้งานที่มีอยู่"

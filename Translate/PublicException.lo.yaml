@@ -1,0 +1,5 @@
+ender.controller.context_missing: "ການເຮັດວຽກແມ່ນບໍ່ມີຢູ່ໃນສະຖານທີ່ນີ້."
+ender.controller.identity_invalid: "ການຄາດຄະເນດິນຟ້າອາກາດໃນມື້ນີ້ແມ່ນບໍ່ສາມາດບັນທຶກ."
+ender.controller.parameters_unavailable: "ສະຖານທີ່ການເຮັດວຽກແມ່ນບໍ່ສາມາດເຮັດໄດ້."
+ender.controller.service_unavailable: "ການບໍລິການທີ່ຕ້ອງການສໍາລັບການເຮັດວຽກນີ້ແມ່ນບໍ່ມີ."
+ender.controller.session_unavailable: "ການເຮັດວຽກນີ້ຕ້ອງການການເຮັດວຽກທີ່ໃຊ້ເວລາ."

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Tomis aplinkybėmis šio veiksmo nėra.</text>
+  <text key="ender.controller.identity_invalid">Dabartinės tapatybės nebuvo galima patikrinti.</text>
+  <text key="ender.controller.parameters_unavailable">@ info: whatsthis</text>
+  <text key="ender.controller.service_unavailable">PaslaugA, reikalinga šiam veiksmui, yra neprieinama.</text>
+  <text key="ender.controller.session_unavailable">šiam veiksmui reikalingas prieinamas posėdis.</text>
+</translations>

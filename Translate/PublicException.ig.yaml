@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Ọ bụrụ na ị na-agba ọsọ, ị na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ."
+ender.controller.identity_invalid: "Ọ bụrụ na ị na-ekwu ọ bụla na-ekwu ọ bụla, ọ bụrụ na ị na-ekwu ọ bụla, ọ bụrụ na ị na-ekwu ọ bụla na-ekwu ọ bụla."
+ender.controller.parameters_unavailable: "The akụkụ akụkụ bụghị na-akụkụ."
+ender.controller.service_unavailable: "Ọzọkwa, a ọrụ dị mkpa maka nke a akụkụ bụghị na-enye."
+ender.controller.session_unavailable: "Ọ bụrụ na ị na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ."

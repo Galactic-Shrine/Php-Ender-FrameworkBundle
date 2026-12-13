@@ -1,0 +1,5 @@
+ender.controller.context_missing: "La ago ne estas havebla en tiu kunteksto."
+ender.controller.identity_invalid: "La nuna identeco ne povus esti konfirmita."
+ender.controller.parameters_unavailable: "La ago agordoj estas neatingeblaj."
+ender.controller.service_unavailable: "Servo necesa por tiu ago estas neatingebla."
+ender.controller.session_unavailable: "Tiu ago postulas haveblan sesion."

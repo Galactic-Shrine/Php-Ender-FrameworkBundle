@@ -1,0 +1,5 @@
+ender.controller.context_missing: "このコンテキストでは、アクションは利用できません。"
+ender.controller.identity_invalid: "現在のアイデンティティは検証できませんでした。"
+ender.controller.parameters_unavailable: "アクションの設定は利用できません。"
+ender.controller.service_unavailable: "このアクションに必要なサービスは利用できません。"
+ender.controller.session_unavailable: "このアクションは、利用可能なセッションが必要です。"

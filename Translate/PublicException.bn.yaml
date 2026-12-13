@@ -1,0 +1,5 @@
+ender.controller.context_missing: "এই প্রসঙ্গে কর্ম বর্তমানে উপলব্ধ নয়।"
+ender.controller.identity_invalid: "বর্তমান পরিচয় যাচাই করা যায়নি ।"
+ender.controller.parameters_unavailable: "কর্ম সংক্রান্ত বৈশিষ্ট্য উপলব্ধ নয়।"
+ender.controller.service_unavailable: "এই কর্ম সংক্রান্ত একটি পরিসেবা উপলব্ধ নয়।"
+ender.controller.session_unavailable: "এই কাজের জন্য একটি সেশন প্রয়োজন ।"

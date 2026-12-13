@@ -1,0 +1,5 @@
+ender.controller.context_missing: "V tejto súvislosti nie je opatrenie k dispozícii."
+ender.controller.identity_invalid: "Súčasnú identitu nebolo možné overiť."
+ender.controller.parameters_unavailable: "Nastavenie akcie je nedostupné."
+ender.controller.service_unavailable: "Služba potrebná pre túto akciu nie je k dispozícii."
+ender.controller.session_unavailable: "Táto akcia si vyžaduje dostupné zasadnutie."

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Wannan aiki ne mai amfani a cikin wannan karfe.</text>
+  <text key="ender.controller.identity_invalid">The current identity ne iya sauri.</text>
+  <text key="ender.controller.parameters_unavailable">Tsarin aiki ne mai amfani.</text>
+  <text key="ender.controller.service_unavailable">The service required for this action ne mai amfani.</text>
+  <text key="ender.controller.session_unavailable">Wannan aiki za ka iya sa&#x27;an da aka sa&#x27;an.</text>
+</translations>

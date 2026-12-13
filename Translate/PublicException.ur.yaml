@@ -1,0 +1,5 @@
+ender.controller.context_missing: "عمل اس ضمن میں دستیاب نہیں ہے۔"
+ender.controller.identity_invalid: "موجودہ شناخت کی توثیق نہیں ہو سکی۔"
+ender.controller.parameters_unavailable: "عمل کی ترتیبات غیر مصدقہ ہیں۔"
+ender.controller.service_unavailable: "اس عمل کے لیے ضروری سروس غیر معین ہے۔"
+ender.controller.session_unavailable: "اس عمل کو دستیاب سیشن درکار ہوتا ہے۔"

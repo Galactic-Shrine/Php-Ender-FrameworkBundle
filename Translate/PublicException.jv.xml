@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Aksi iki ora bisa diakses ing konteks iki.</text>
+  <text key="ender.controller.identity_invalid">Identitas iki ora ora ora bisa dikonfirmasi.</text>
+  <text key="ender.controller.parameters_unavailable">Tetapan aksi iku ora tidak tersedia.</text>
+  <text key="ender.controller.service_unavailable">Layanan sing dibutuhkan kanggo tindakan iki ora tidak tersedia.</text>
+  <text key="ender.controller.session_unavailable">Tindakan iki kudu sesi.</text>
+</translations>

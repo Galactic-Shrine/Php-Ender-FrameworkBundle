@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Акција није доступна у том контексту.",
+  "ender.controller.identity_invalid": "Тренутна идентитет се не може потврдити.",
+  "ender.controller.parameters_unavailable": "Подешавања акција нису доступна.",
+  "ender.controller.service_unavailable": "Услуге потребне за ову акцију нису доступне.",
+  "ender.controller.session_unavailable": "Ова акција захтева доступну сесију."
+}

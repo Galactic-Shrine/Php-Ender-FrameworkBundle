@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Aksi ieu teu tersedia dina konteks ieu."
+ender.controller.identity_invalid: "Identitas nu ayeuna teu bisa diperiksa."
+ender.controller.parameters_unavailable: "Langkah-langkah ieu teu bisa diakses."
+ender.controller.service_unavailable: "Layanan nu dibutuhkan pikeun tindakan ieu teu tersedia."
+ender.controller.session_unavailable: "Langkah ieu kudu hiji sesi anu tersedia."

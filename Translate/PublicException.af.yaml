@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Die maatreg is in hierdie konteks nie beskikbaar nie."
+ender.controller.identity_invalid: "Die huidige identiteit kan nie bevestig word nie."
+ender.controller.parameters_unavailable: "Die aksies is nie beskikbaar nie."
+ender.controller.service_unavailable: "'N Dienste wat vir hierdie aktie vereis word, is nie beskikbaar nie."
+ender.controller.session_unavailable: "Hierdie aktie vereis 'n beskikbaar sesie."

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">הפעולה אינה זמינה בהקשר זה.</text>
+  <text key="ender.controller.identity_invalid">לא ניתן לאמת את הזהות הנוכחית.</text>
+  <text key="ender.controller.parameters_unavailable">הגדרות הפעולה אינן זמינות.</text>
+  <text key="ender.controller.service_unavailable">שירות נדרש לפעולה זו אינו זמין.</text>
+  <text key="ender.controller.session_unavailable">פעולה זו דורשת ישיבה זמינה.</text>
+</translations>

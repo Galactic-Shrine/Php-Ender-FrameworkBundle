@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">因此,此動作不可用。</text>
+  <text key="ender.controller.identity_invalid">目前的身份無法被驗證。</text>
+  <text key="ender.controller.parameters_unavailable">動作設定值已無效。</text>
+  <text key="ender.controller.service_unavailable">無法提供此動作需要的服務。</text>
+  <text key="ender.controller.session_unavailable">此動作需要可用的分会議。</text>
+</translations>

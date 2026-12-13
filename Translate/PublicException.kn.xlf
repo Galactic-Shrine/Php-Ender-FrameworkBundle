@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="kn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.controller.context_missing" xml:space="preserve"><source>The action is not available in this context.</source><target>ಆದ್ದರಿಂದ ಈ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟಂತೆ ಈ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆಗೆ ಸಂಬಂಧಪಟ್ಟ ವಿಚಾರಣೆ.</target></trans-unit>
+      <trans-unit id="ender.controller.identity_invalid" xml:space="preserve"><source>The current identity could not be verified.</source><target>ಇವೆಲ್ಲವನ್ನೂ ಪ್ರತಿಕ್ರಿಯಿಸಿರುವುದಿಲ್ಲ ಎಂದು ತಿಳಿದು ಬಂದಿದೆ.</target></trans-unit>
+      <trans-unit id="ender.controller.parameters_unavailable" xml:space="preserve"><source>The action settings are unavailable.</source><target>ಇವರೆಲ್ಲರಿಗೂ ಅನ್ವಯಿಸುವುದಿಲ್ಲ.</target></trans-unit>
+      <trans-unit id="ender.controller.service_unavailable" xml:space="preserve"><source>A service required for this action is unavailable.</source><target>ಈ ಕೆಲಸಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಈ ಕೆಲಸಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಒತ್ತಡವಿರುವುದಿಲ್ಲ.</target></trans-unit>
+      <trans-unit id="ender.controller.session_unavailable" xml:space="preserve"><source>This action requires an available session.</source><target>ಇದಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ, ಅಧಿವೇಶನಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ, ಅಧಿವೇಶನಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

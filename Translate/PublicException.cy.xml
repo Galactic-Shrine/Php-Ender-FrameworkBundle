@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Mae&#x27;r cynhyrchion yn cael ei ddefnyddio yn y kontekst.</text>
+  <text key="ender.controller.identity_invalid">Mae&#x27;r identity yn cael ei ffeil yn cael ei ffeil.</text>
+  <text key="ender.controller.parameters_unavailable">Mae&#x27;r cwsmeriaid ac yn cael ei ddefnyddio.</text>
+  <text key="ender.controller.service_unavailable">Mae&#x27;r cwsmeriaid yn cael ei ddefnyddio ar gyfer y cwsmeriaid hwn.</text>
+  <text key="ender.controller.session_unavailable">Mae&#x27;r fwydr yn cael ei fwydr yn cael ei fwydr yn cael ei fwydr.</text>
+</translations>

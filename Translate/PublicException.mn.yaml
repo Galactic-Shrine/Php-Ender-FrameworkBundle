@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Эдгээр контекст дээр үйл явц байдаггүй."
+ender.controller.identity_invalid: "Дараагийн идентитет баталгаажуулах болно."
+ender.controller.parameters_unavailable: "Дараа нь үйл явцад тохиромжтой байдаг."
+ender.controller.service_unavailable: "Энэ үйл явц нь нунтагтай үйлчилгээ байдаг."
+ender.controller.session_unavailable: "Энэ үйл явц нь хэрэглэгддэг сеанс хэрэгтэй."

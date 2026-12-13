@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ọ bụrụ na ị na-agba ọsọ, ị na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.</text>
+  <text key="ender.controller.identity_invalid">Ọ bụrụ na ị na-ekwu ọ bụla na-ekwu ọ bụla, ọ bụrụ na ị na-ekwu ọ bụla, ọ bụrụ na ị na-ekwu ọ bụla na-ekwu ọ bụla.</text>
+  <text key="ender.controller.parameters_unavailable">The akụkụ akụkụ bụghị na-akụkụ.</text>
+  <text key="ender.controller.service_unavailable">Ọzọkwa, a ọrụ dị mkpa maka nke a akụkụ bụghị na-enye.</text>
+  <text key="ender.controller.session_unavailable">Ọ bụrụ na ị na-agba ọsọ ọsọ ọsọ ọsọ ọsọ ọsọ.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Tato akce není v této souvislosti k dispozici.</text>
+  <text key="ender.controller.identity_invalid">Současná identita nemohla být ověřena.</text>
+  <text key="ender.controller.parameters_unavailable">Nastavení akce není k dispozici.</text>
+  <text key="ender.controller.service_unavailable">Služba potřebná pro tuto akci není k dispozici.</text>
+  <text key="ender.controller.session_unavailable">Tato akce vyžaduje dostupné zasedání.</text>
+</translations>

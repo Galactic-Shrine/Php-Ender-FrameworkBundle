@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ebben az összefüggésben nem áll rendelkezésre intézkedés.</text>
+  <text key="ender.controller.identity_invalid">A jelenlegi személyazonosságot nem lehetett ellenőrizni.</text>
+  <text key="ender.controller.parameters_unavailable">Az akcióbeállítások nem érhetők el.</text>
+  <text key="ender.controller.service_unavailable">Ehhez a művelethez nem áll rendelkezésre szolgáltatás.</text>
+  <text key="ender.controller.session_unavailable">Ehhez az akcióhoz rendelkezésre álló munkamenet szükséges.</text>
+</translations>

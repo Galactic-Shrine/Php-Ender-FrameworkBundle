@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Ákvarðanir eru ekki til staðar í þessum kontextum."
+ender.controller.identity_invalid: "Núverandi einstaklingur er ekki hægt að staðfesta."
+ender.controller.parameters_unavailable: "Áætlanir um aðgerðir eru ekki til staðar."
+ender.controller.service_unavailable: "Þjónust sem er nauðsynlegt fyrir þessa aðgerða er ekki til staðar."
+ender.controller.session_unavailable: "Þessar aðgerðir krefjast áætlað sammála."

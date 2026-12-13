@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Η δράση δεν είναι διαθέσιμη στο πλαίσιο αυτό.</text>
+  <text key="ender.controller.identity_invalid">Η τρέχουσα ταυτότητα δεν ήταν δυνατόν να επαληθευτεί.</text>
+  <text key="ender.controller.parameters_unavailable">Οι ρυθμίσεις ενέργειας δεν είναι διαθέσιμες.</text>
+  <text key="ender.controller.service_unavailable">Μια υπηρεσία που απαιτείται για την ενέργεια αυτή δεν είναι διαθέσιμη.</text>
+  <text key="ender.controller.session_unavailable">Αυτή η ενέργεια απαιτεί μια διαθέσιμη συνεδρία.</text>
+</translations>

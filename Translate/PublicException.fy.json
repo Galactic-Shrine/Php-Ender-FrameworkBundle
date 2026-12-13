@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "De aksje is yn dit kontekst noch oanbod.",
+  "ender.controller.identity_invalid": "De aktuele identiteit waard noch net verifyarre.",
+  "ender.controller.parameters_unavailable": "De aksje setings binne noch oanbod.",
+  "ender.controller.service_unavailable": "De tsjinst dy't foar dizze aksje gebrûk is noch oanbod.",
+  "ender.controller.session_unavailable": "Dit aksje krekt in oanbiedende sesje."
+}

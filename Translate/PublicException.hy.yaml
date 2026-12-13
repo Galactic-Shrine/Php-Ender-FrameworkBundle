@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Աշխատանքը այս պայմաններում չունի."
+ender.controller.identity_invalid: "Հիմնական հոդված՝ Հիմնական հոդվածը չպետք է հաստատվի։"
+ender.controller.parameters_unavailable: "Աշխատանքային գործունեությունը չունի."
+ender.controller.service_unavailable: "Աշխատանքը, որը անհրաժեշտ է այս գործունեության համար, չունի:"
+ender.controller.session_unavailable: "Այս գործունեության համար անհրաժեշտ է մանրամասական հանդիպումը։"

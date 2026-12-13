@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Yon aksyon pa disponib nan konte sa a."
+ender.controller.identity_invalid: "Isit la anvan se pa ka vize."
+ender.controller.parameters_unavailable: "Sèt aksyon yo pa disponib."
+ender.controller.service_unavailable: "Yon sèvis bezwen pou akò sa a se pa disponib."
+ender.controller.session_unavailable: "Nan akò sa a, bezwen yon sesyon disponib."

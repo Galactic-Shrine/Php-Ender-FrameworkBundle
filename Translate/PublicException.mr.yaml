@@ -1,0 +1,5 @@
+ender.controller.context_missing: "या संदर्भात कारवाई उपलब्ध नाही."
+ender.controller.identity_invalid: "वर्तमान अस्तित्व पुष्टिकारित होऊ शकत नाही."
+ender.controller.parameters_unavailable: "कारवाई व्यवस्था उपलब्ध नाही."
+ender.controller.service_unavailable: "यासाठी आवश्यक सेवा उपलब्ध नाही."
+ender.controller.session_unavailable: "यासाठी एक उपलब्ध सत्र आवश्यक आहे."

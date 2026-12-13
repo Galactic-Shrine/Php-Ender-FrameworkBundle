@@ -1,0 +1,5 @@
+ender.controller.context_missing: "ይህ ክወና በይነገጽ ውስጥ ይሰጣል."
+ender.controller.identity_invalid: "የሙዚቃ ስሜት ማረጋገጥ አይችልም."
+ender.controller.parameters_unavailable: "የኃይል መቆጣጠሪያዎች ማግኘት አይችልም."
+ender.controller.service_unavailable: "የንግድ ለማግኘት የሚፈልጉ አገልግሎት አይችልም."
+ender.controller.session_unavailable: "ይህ መጋቢት አንድ መጋቢት መጋቢት ያስፈልጋል."

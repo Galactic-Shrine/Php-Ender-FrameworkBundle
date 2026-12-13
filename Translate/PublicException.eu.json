@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Ekintza ez dago testuinguru honetan erabilgarri.",
+  "ender.controller.identity_invalid": "Ezin izan da uneko identitatea egiaztatu.",
+  "ender.controller.parameters_unavailable": "Ekintza-ezarpenak ez daude erabilgarri.",
+  "ender.controller.service_unavailable": "Ekintza honetarako behar den zerbitzua ez dago erabilgarri.",
+  "ender.controller.session_unavailable": "Ekintza honek saio erabilgarri bat behar du."
+}

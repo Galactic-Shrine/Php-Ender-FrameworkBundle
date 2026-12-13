@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">D&#x27;Aktioun ass an dësem Kontext nicht verfügbar.</text>
+  <text key="ender.controller.identity_invalid">Déi aktuell Identitéit kann net verifizéiert ginn.</text>
+  <text key="ender.controller.parameters_unavailable">D&#x27;Aktionsinstellungen sinn nicht verfügbar.</text>
+  <text key="ender.controller.service_unavailable">D&#x27;Service fir dës Aktioun ass un verfügbar.</text>
+  <text key="ender.controller.session_unavailable">Dës Aktioun erfordert eng verfügbare Session.</text>
+</translations>

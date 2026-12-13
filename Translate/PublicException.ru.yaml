@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Действия в этом контексте недоступны."
+ender.controller.identity_invalid: "Нынешняя личность не может быть проверена."
+ender.controller.parameters_unavailable: "Настройки действия недоступны."
+ender.controller.service_unavailable: "Услуга, необходимая для этого действия, недоступна."
+ender.controller.session_unavailable: "Для этого требуется доступный сеанс."

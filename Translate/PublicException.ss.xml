@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Kuhlolwe kulungile nge-SE.</text>
+  <text key="ender.controller.identity_invalid">Ukubonisa yonke imiphumela.</text>
+  <text key="ender.controller.parameters_unavailable">Imikhiqizo Letihlobene</text>
+  <text key="ender.controller.service_unavailable">Usayizi yebhizinisi yebhizinisi yebhizinisi yebhizinisi yebhizinisi.</text>
+  <text key="ender.controller.session_unavailable">Kuhlolwe kulungile nge-Sessions.</text>
+</translations>

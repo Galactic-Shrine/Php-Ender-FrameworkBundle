@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Tomis aplinkybėmis šio veiksmo nėra.",
+  "ender.controller.identity_invalid": "Dabartinės tapatybės nebuvo galima patikrinti.",
+  "ender.controller.parameters_unavailable": "@ info: whatsthis",
+  "ender.controller.service_unavailable": "PaslaugA, reikalinga šiam veiksmui, yra neprieinama.",
+  "ender.controller.session_unavailable": "šiam veiksmui reikalingas prieinamas posėdis."
+}

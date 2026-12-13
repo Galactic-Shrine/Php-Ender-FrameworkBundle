@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">این اقدام در این زمینه موجود نیست.</text>
+  <text key="ender.controller.identity_invalid">هویت فعلی را نمی توان تایید کرد.</text>
+  <text key="ender.controller.parameters_unavailable">تنظیمات عمل در دسترس نیست.</text>
+  <text key="ender.controller.service_unavailable">خدماتی که برای این اقدام لازم است در دسترس نیست.</text>
+  <text key="ender.controller.session_unavailable">این اقدام نیازمند یک جلسه در دسترس است.</text>
+</translations>

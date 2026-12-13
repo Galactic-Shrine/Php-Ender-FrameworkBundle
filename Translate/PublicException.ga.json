@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Níl an ghníomhaíocht ar fáil sa chomhthéacs seo.",
+  "ender.controller.identity_invalid": "Níorbh fhéidir an t-aitheantas reatha a fhíorú.",
+  "ender.controller.parameters_unavailable": "Níl na socruithe gníomhaíochta ar fáil.",
+  "ender.controller.service_unavailable": "Níl seirbhís a theastaíonn don ghníomhaíocht seo ar fáil.",
+  "ender.controller.session_unavailable": "Éilíonn an gníomh seo seisiún ar fáil."
+}

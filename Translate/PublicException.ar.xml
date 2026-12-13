@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">وليس الإجراء متاحاً في هذا السياق.</text>
+  <text key="ender.controller.identity_invalid">ولا يمكن التحقق من الهوية الحالية.</text>
+  <text key="ender.controller.parameters_unavailable">غير متاحة لإطارات العمل.</text>
+  <text key="ender.controller.service_unavailable">ولا توجد خدمة مطلوبة لهذا العمل.</text>
+  <text key="ender.controller.session_unavailable">ويتطلب هذا الإجراء عقد دورة متاحة.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Աշխատանքը այս պայմաններում չունի.</text>
+  <text key="ender.controller.identity_invalid">Հիմնական հոդված՝ Հիմնական հոդվածը չպետք է հաստատվի։</text>
+  <text key="ender.controller.parameters_unavailable">Աշխատանքային գործունեությունը չունի.</text>
+  <text key="ender.controller.service_unavailable">Աշխատանքը, որը անհրաժեշտ է այս գործունեության համար, չունի:</text>
+  <text key="ender.controller.session_unavailable">Այս գործունեության համար անհրաժեշտ է մանրամասական հանդիպումը։</text>
+</translations>

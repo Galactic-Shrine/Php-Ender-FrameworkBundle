@@ -2,6 +2,7 @@
 declare(strict_types=1);
 namespace GalacticShrine\Ender\FrameworkBundle\Controller;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\DependencyInjection\Container;
 use GalacticShrine\Ender\HttpFoundation\{Request, Response};
 
@@ -16,7 +17,12 @@ final readonly class ControllerInvoker
         $Response = $Controller instanceof AbstractController
             ? $Controller->WithContext(new ControllerContext($this->Services, $Request, $this->Parameters), $Call)
             : $Call();
-        if (!$Response instanceof Response) { throw new \LogicException('Controller actions must return an Ender Response.'); }
+        if (!$Response instanceof Response) {
+            throw ExceptionMessages::Attach(
+                new \LogicException('Controller actions must return an Ender Response.'),
+                'ender.http.handler_response_invalid',
+            );
+        }
         return $Response;
     }
 }

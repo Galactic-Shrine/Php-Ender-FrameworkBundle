@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Ang aksyon mao ang wala sa pag-usup sa konteksto."
+ender.controller.identity_invalid: "Kini nga identity mao ang wala sa verification."
+ender.controller.parameters_unavailable: "Ang mga aksyon nga mga setting mao ang wala."
+ender.controller.service_unavailable: "Ang usa ka serbisyo nga mahibalo alang sa niini nga aksyon mao ang wala."
+ender.controller.session_unavailable: "Ang pagbabayad niini mao ang pagbabayad sa isang session."

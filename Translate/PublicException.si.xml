@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">මෙම ක් රියාවලිය මෙම ප් රතිඵලයේ ලබා ගත නොහැකිය.</text>
+  <text key="ender.controller.identity_invalid">මේ තත්ත්වය තහවුරු කළ නොහැකිය.</text>
+  <text key="ender.controller.parameters_unavailable">ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක ක්රියාත්මක නොවේ.</text>
+  <text key="ender.controller.service_unavailable">මෙම ක් රියාවලිය සඳහා අවශ්ය සේවාවක් ලබා ගත නොහැකි වේ.</text>
+  <text key="ender.controller.session_unavailable">මෙම ක් රියාවලිය සඳහා අවශ්ය සමුළුවක් ලබා ගත හැකිය.</text>
+</translations>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ti maysa ket isu ti agtawen iti konteksto.</text>
+  <text key="ender.controller.identity_invalid">Agbiruk iti verification ti identity.</text>
+  <text key="ender.controller.parameters_unavailable">Agbiruk iti aksyon.</text>
+  <text key="ender.controller.service_unavailable">Ti maysa a tulong a pagsasaritaan dagitoy ket ti tulong a pagsasaritaan dagitoy.</text>
+  <text key="ender.controller.session_unavailable">Agtawenak idi iti maysa a session.</text>
+</translations>

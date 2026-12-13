@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">இந்நிலையில் நடவடிக்கை எடுக்கப்படவில்லை.</text>
+  <text key="ender.controller.identity_invalid">தற்போதைய அடையாளம் உறுதி செய்யப்படவில்லை.</text>
+  <text key="ender.controller.parameters_unavailable">அந்நிய செலாவணி நடவடிக்கைகள் கிடைக்கவில்லை.</text>
+  <text key="ender.controller.service_unavailable">இந்த நடவடிக்கைக்கு தேவையான ஒரு சேவை கிடைக்கவில்லை.</text>
+  <text key="ender.controller.session_unavailable">இந்த நடவடிக்கை ஒரு கிடைக்கும் சந்திப்பு தேவை.</text>
+</translations>

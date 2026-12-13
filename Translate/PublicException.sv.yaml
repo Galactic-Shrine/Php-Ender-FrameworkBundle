@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Åtgärden finns inte i detta sammanhang."
+ender.controller.identity_invalid: "Den nuvarande identiteten kunde inte verifieras."
+ender.controller.parameters_unavailable: "Åtgärdsinställningarna är inte tillgängliga."
+ender.controller.service_unavailable: "En tjänst som krävs för denna åtgärd är otillgänglig."
+ender.controller.session_unavailable: "Denna åtgärd kräver en tillgänglig session."

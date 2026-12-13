@@ -1,0 +1,5 @@
+ender.controller.context_missing: "La acción nun ye disponible n'esto contextu."
+ender.controller.identity_invalid: "La identidá actual nun pudo ser verificada."
+ender.controller.parameters_unavailable: "El sistema d'acción nun ye accesible."
+ender.controller.service_unavailable: "Un serviciu necesariu pa esta acción nun ye disponible."
+ender.controller.session_unavailable: "Esta acción requieren una sesión disponible."

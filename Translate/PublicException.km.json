@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "ការធ្វើដំណើរនេះមិនអាចរកបាននៅលើគោលការណ៍នេះ។",
+  "ender.controller.identity_invalid": "សាកលវិទ្យាល័យនេះមិនអាចរកបានដើម្បីបញ្ជាក់សាកលវិទ្យាល័យនេះ។",
+  "ender.controller.parameters_unavailable": "ប្រព័ន្ធប្រតិបត្តិការមិនអាចរកបាន។",
+  "ender.controller.service_unavailable": "ការសេវាកម្មដែលត្រូវការសម្រាប់ការធ្វើដំណើរនេះមិនអាចរកបាន។",
+  "ender.controller.session_unavailable": "ការធ្វើដំណើរនេះគួរតែមានការធ្វើដំណើរដែលអាចរកបាន។"
+}

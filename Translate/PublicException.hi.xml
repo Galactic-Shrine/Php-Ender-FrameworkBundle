@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">इस संदर्भ में कार्रवाई उपलब्ध नहीं है।</text>
+  <text key="ender.controller.identity_invalid">वर्तमान पहचान को सत्यापित नहीं किया जा सकता है।</text>
+  <text key="ender.controller.parameters_unavailable">कार्रवाई सेटिंग्स अनुपलब्ध हैं।</text>
+  <text key="ender.controller.service_unavailable">इस कार्रवाई के लिए आवश्यक सेवा अनुपलब्ध है।</text>
+  <text key="ender.controller.session_unavailable">इस कार्रवाई के लिए एक उपलब्ध सत्र की आवश्यकता होती है।</text>
+</translations>

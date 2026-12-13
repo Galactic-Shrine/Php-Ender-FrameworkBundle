@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Veprimi nuk është në dispozicion në këtë kontekst.</text>
+  <text key="ender.controller.identity_invalid">Identiteti aktual nuk mund të verifikohet.</text>
+  <text key="ender.controller.parameters_unavailable">Rregullimet e veprimit nuk janë në dispozicion.</text>
+  <text key="ender.controller.service_unavailable">Një shërbim i kërkuar për këtë veprim nuk është në dispozicion.</text>
+  <text key="ender.controller.session_unavailable">Ky veprim kërkon një seancë në dispozicion.</text>
+</translations>

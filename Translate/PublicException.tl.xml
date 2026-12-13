@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ang pagkilos ay hindi makukuha sa kontekstong ito.</text>
+  <text key="ender.controller.identity_invalid">Ang kasalukuyang pagkakakilanlan ay hindi mapatunayan.</text>
+  <text key="ender.controller.parameters_unavailable">Ang mga aksyon ay hindi maaaring makuha.</text>
+  <text key="ender.controller.service_unavailable">Ang paglilingkod na kinakailangan para sa pagkilos na ito ay hindi maaaring makuha.</text>
+  <text key="ender.controller.session_unavailable">Ang pagkilos na ito ay nangangailangan ng isang sesyon.</text>
+</translations>

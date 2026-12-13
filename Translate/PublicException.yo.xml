@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ti akọkọ ti akọkọ ti o ba ti o ba ti o ba ni akọkọ ni akọkọ ni akọkọ.</text>
+  <text key="ender.controller.identity_invalid">Iṣakoso ti o ni ko le ṣeto.</text>
+  <text key="ender.controller.parameters_unavailable">Iṣakoso ti akọkọ ti wa ni iṣakoso.</text>
+  <text key="ender.controller.service_unavailable">Awọn iṣẹ ti o ti wa ni ibamu ni ibamu ni ibamu.</text>
+  <text key="ender.controller.session_unavailable">Ni ibamu ti o ti wa ni ibamu ti o wa ni ibamu.</text>
+</translations>

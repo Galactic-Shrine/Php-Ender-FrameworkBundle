@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">De aksje is yn dit kontekst noch oanbod.</text>
+  <text key="ender.controller.identity_invalid">De aktuele identiteit waard noch net verifyarre.</text>
+  <text key="ender.controller.parameters_unavailable">De aksje setings binne noch oanbod.</text>
+  <text key="ender.controller.service_unavailable">De tsjinst dy&#x27;t foar dizze aksje gebrûk is noch oanbod.</text>
+  <text key="ender.controller.session_unavailable">Dit aksje krekt in oanbiedende sesje.</text>
+</translations>

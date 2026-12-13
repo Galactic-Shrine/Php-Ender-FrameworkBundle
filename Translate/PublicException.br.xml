@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">D&#x27;Actum e&#x27;s not available in this context.</text>
+  <text key="ender.controller.identity_invalid">Sa&#x27; e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.controller.parameters_unavailable">D&#x27;Acting settings are non-disponible.</text>
+  <text key="ender.controller.service_unavailable">Un service qu&#x27;e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+  <text key="ender.controller.session_unavailable">D&#x27;aul e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</text>
+</translations>

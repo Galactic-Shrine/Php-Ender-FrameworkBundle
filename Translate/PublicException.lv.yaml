@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Darbība šajā kontekstā nav pieejama."
+ender.controller.identity_invalid: "Neizdevās apstiprināt pašreizējo identitāti."
+ender.controller.parameters_unavailable: "Darbības iestatījumi nav pieejami."
+ender.controller.service_unavailable: "Šai darbībai nepieciešamais pakalpojums nav pieejams."
+ender.controller.session_unavailable: "Šai darbībai nepieciešama pieejama sesija."

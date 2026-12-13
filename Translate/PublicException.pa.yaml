@@ -1,0 +1,5 @@
+ender.controller.context_missing: "ਇਹ ਸਹਾਇਤਾ ਇਸ ਸੰਪਰਕ ਵਿੱਚ ਉਪਲੱਬਧ ਨਹੀਂ ਹੈ."
+ender.controller.identity_invalid: "ਨਹੀ ਹੈ, ਜੋ ਕਿ ਨਹੀ ਹੈ, ਜੋ ਕਿ ਨਹੀ ਹੈ, ਜੋ ਕਿ ਨਹੀ ਹੈ."
+ender.controller.parameters_unavailable: "ਕਾਰਵਾਈ ਸਿਸਟਮ ਉਪਲੱਬਧ ਹਨ."
+ender.controller.service_unavailable: "ਇਹ ਕਾਰਵਾਈ ਕਰਨ ਲਈ ਲੋੜ ਹੈ ਸੇਵਾ ਨੂੰ ਉਪਲੱਬਧ ਨਹੀਂ ਹੈ."
+ender.controller.session_unavailable: "ਇਹ ਕਾਰਵਾਈ ਕਰਨ ਲਈ ਇੱਕ ਉਪਲੱਬਧ ਸਿਸਟਮ ਦੀ ਲੋੜ ਹੈ."

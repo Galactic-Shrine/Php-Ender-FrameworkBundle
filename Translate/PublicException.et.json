@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Meede ei ole selles kontekstis kättesaadav.",
+  "ender.controller.identity_invalid": "Praegust identiteeti ei olnud võimalik kontrollida.",
+  "ender.controller.parameters_unavailable": "Tegevuse seadistused ei ole saadaval.",
+  "ender.controller.service_unavailable": "Selle toimingu jaoks vajalik teenus ei ole kättesaadav.",
+  "ender.controller.session_unavailable": "See tegevus nõuab saadaolevat seanssi."
+}

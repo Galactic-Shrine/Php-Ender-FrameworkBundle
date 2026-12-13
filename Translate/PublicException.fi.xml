@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Toimia ei voida toteuttaa tässä yhteydessä.</text>
+  <text key="ender.controller.identity_invalid">Nykyistä henkilöllisyyttä ei voitu varmistaa.</text>
+  <text key="ender.controller.parameters_unavailable">Toiminta-asetuksia ei ole saatavilla.</text>
+  <text key="ender.controller.service_unavailable">Tähän toimeen tarvittavaa palvelua ei ole saatavilla.</text>
+  <text key="ender.controller.session_unavailable">Tämä toiminta edellyttää käytettävissä olevaa istuntoa.</text>
+</translations>

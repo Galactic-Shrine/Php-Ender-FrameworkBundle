@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Eylem bu bağlamda mevcut değildir.",
+  "ender.controller.identity_invalid": "Mevcut kimlik doğrulanamazdı.",
+  "ender.controller.parameters_unavailable": "Eylem ayarları mevcut değildir.",
+  "ender.controller.service_unavailable": "Bu eylem için gerekli bir hizmet mevcut değildir.",
+  "ender.controller.session_unavailable": "Bu eylem mevcut bir seans gerektirir."
+}

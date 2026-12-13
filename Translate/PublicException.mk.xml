@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Акцијата не е достапна во овој контекст.</text>
+  <text key="ender.controller.identity_invalid">Сегашната идентитет не може да се потврди.</text>
+  <text key="ender.controller.parameters_unavailable">Податоците за дејствување не се достапни.</text>
+  <text key="ender.controller.service_unavailable">Услугата потребна за оваа акција не е достапна.</text>
+  <text key="ender.controller.session_unavailable">Оваа акција бара достапна сесија.</text>
+</translations>

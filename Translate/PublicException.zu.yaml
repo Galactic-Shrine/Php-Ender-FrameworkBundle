@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Ukukhanyisa isikhanyisa ku-this kontekst."
+ender.controller.identity_invalid: "Ukuhlolwa kwe-Identification ye-Identification ye-Identification ye-Identification."
+ender.controller.parameters_unavailable: "Ukukhanyisa ukhuseleko ukhuseleko."
+ender.controller.service_unavailable: "Umkhakha yokuthunyelwa ku-to-action ayikuthunyelwa."
+ender.controller.session_unavailable: "Ukukhangisa ukukhangisa ukukhangisa ukukhangisa."

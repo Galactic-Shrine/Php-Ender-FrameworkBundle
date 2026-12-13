@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Ang pagkilos ay hindi makukuha sa kontekstong ito."
+ender.controller.identity_invalid: "Ang kasalukuyang pagkakakilanlan ay hindi mapatunayan."
+ender.controller.parameters_unavailable: "Ang mga aksyon ay hindi maaaring makuha."
+ender.controller.service_unavailable: "Ang paglilingkod na kinakailangan para sa pagkilos na ito ay hindi maaaring makuha."
+ender.controller.session_unavailable: "Ang pagkilos na ito ay nangangailangan ng isang sesyon."

@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Aksi iki ora bisa diakses ing konteks iki.",
+  "ender.controller.identity_invalid": "Identitas iki ora ora ora bisa dikonfirmasi.",
+  "ender.controller.parameters_unavailable": "Tetapan aksi iku ora tidak tersedia.",
+  "ender.controller.service_unavailable": "Layanan sing dibutuhkan kanggo tindakan iki ora tidak tersedia.",
+  "ender.controller.session_unavailable": "Tindakan iki kudu sesi."
+}

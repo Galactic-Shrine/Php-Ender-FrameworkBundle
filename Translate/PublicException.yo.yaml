@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Ti akọkọ ti akọkọ ti o ba ti o ba ti o ba ni akọkọ ni akọkọ ni akọkọ."
+ender.controller.identity_invalid: "Iṣakoso ti o ni ko le ṣeto."
+ender.controller.parameters_unavailable: "Iṣakoso ti akọkọ ti wa ni iṣakoso."
+ender.controller.service_unavailable: "Awọn iṣẹ ti o ti wa ni ibamu ni ibamu ni ibamu."
+ender.controller.session_unavailable: "Ni ibamu ti o ti wa ni ibamu ti o wa ni ibamu."

@@ -2,6 +2,7 @@
 declare(strict_types=1);
 namespace GalacticShrine\Ender\FrameworkBundle\Controller;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Csrf\CsrfTokenManager;
 use GalacticShrine\Ender\HttpFoundation\{HttpException, JsonResponse, RedirectResponse, Request, Response};
 use GalacticShrine\Ender\Routing\Router;
@@ -35,7 +36,12 @@ abstract class AbstractController
     protected function GetSession(): Session
     {
         $Session = $this->GetRequest()->Attribute(Session::class);
-        if (!$Session instanceof Session) { throw new \LogicException('This action requires SessionMiddleware and a configured session storage.'); }
+        if (!$Session instanceof Session) {
+            throw ExceptionMessages::Attach(
+                new \LogicException('This action requires SessionMiddleware and a configured session storage.'),
+                'ender.controller.session_unavailable',
+            );
+        }
         $this->SessionUsed = true;
         return $Session;
     }
@@ -83,14 +89,22 @@ abstract class AbstractController
 
     protected function GetParameter(string $Name, mixed $Default = null): mixed
     {
-        $Parameters = $this->Context()->Parameters ?? throw new \LogicException('No application parameter provider was configured for this controller.');
+        $Parameters = $this->Context()->Parameters ?? throw ExceptionMessages::Attach(
+            new \LogicException('No application parameter provider was configured for this controller.'),
+            'ender.controller.parameters_unavailable',
+        );
         return $Parameters($Name, $Default);
     }
 
     protected function GetUser(): ?Principal
     {
         $User = $this->GetRequest()->Attribute(Principal::class);
-        if ($User !== null && !$User instanceof Principal) { throw new \LogicException('Invalid authenticated principal on the request.'); }
+        if ($User !== null && !$User instanceof Principal) {
+            throw ExceptionMessages::Attach(
+                new \LogicException('Invalid authenticated principal on the request.'),
+                'ender.controller.identity_invalid',
+            );
+        }
         return $User;
     }
 
@@ -132,15 +146,28 @@ abstract class AbstractController
 
     private function Context(): ControllerContext
     {
-        return $this->Context ?? throw new \LogicException('Controller helpers require an active action context. Use RouteLoader or ControllerInvoker.');
+        return $this->Context ?? throw ExceptionMessages::Attach(
+            new \LogicException('Controller helpers require an active action context. Use RouteLoader or ControllerInvoker.'),
+            'ender.controller.context_missing',
+        );
     }
 
     private function Service(string $Id): object
     {
         $Services = $this->Context()->Services;
-        if (!$Services->Has($Id)) { throw new \LogicException('Controller helper requires the configured service: ' . $Id); }
+        if (!$Services->Has($Id)) {
+            throw ExceptionMessages::Attach(
+                new \LogicException('Controller helper requires the configured service: ' . $Id),
+                'ender.controller.service_unavailable',
+            );
+        }
         $Service = $Services->Get($Id);
-        if (!$Service instanceof $Id) { throw new \LogicException('Invalid controller service: ' . $Id); }
+        if (!$Service instanceof $Id) {
+            throw ExceptionMessages::Attach(
+                new \LogicException('Invalid controller service: ' . $Id),
+                'ender.controller.service_unavailable',
+            );
+        }
         return $Service;
     }
 }

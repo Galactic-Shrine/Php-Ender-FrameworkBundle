@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Sidaas oo ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan ay ku saabsan.</text>
+  <text key="ender.controller.identity_invalid">Xalabka ugu dhismaha waa in aad u dhismaha dhismaha.</text>
+  <text key="ender.controller.parameters_unavailable">Haku waa mid ka mid ah oo ay ka mid ah.</text>
+  <text key="ender.controller.service_unavailable">Haku waa mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid ka mid.</text>
+  <text key="ender.controller.session_unavailable">Sida loo soo xiriir oo ku dib markii ay soo xiriir oo ku dib markii ay soo xiriir.</text>
+</translations>

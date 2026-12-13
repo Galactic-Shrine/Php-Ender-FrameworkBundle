@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Akcija nije dostupna u tom kontekstu.",
+  "ender.controller.identity_invalid": "Trenutačna identiteta nije mogla biti potvrđena.",
+  "ender.controller.parameters_unavailable": "Načini djelovanja nisu dostupni.",
+  "ender.controller.service_unavailable": "Služba potrebna za ovu akciju nije dostupna.",
+  "ender.controller.session_unavailable": "Ova akcija zahtijeva dostupnu sjednicu."
+}

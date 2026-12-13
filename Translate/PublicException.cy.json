@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Mae'r cynhyrchion yn cael ei ddefnyddio yn y kontekst.",
+  "ender.controller.identity_invalid": "Mae'r identity yn cael ei ffeil yn cael ei ffeil.",
+  "ender.controller.parameters_unavailable": "Mae'r cwsmeriaid ac yn cael ei ddefnyddio.",
+  "ender.controller.service_unavailable": "Mae'r cwsmeriaid yn cael ei ddefnyddio ar gyfer y cwsmeriaid hwn.",
+  "ender.controller.session_unavailable": "Mae'r fwydr yn cael ei fwydr yn cael ei fwydr yn cael ei fwydr."
+}

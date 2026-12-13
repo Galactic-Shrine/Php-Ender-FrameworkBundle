@@ -1,0 +1,7 @@
+{
+  "ender.controller.context_missing": "Ebben az összefüggésben nem áll rendelkezésre intézkedés.",
+  "ender.controller.identity_invalid": "A jelenlegi személyazonosságot nem lehetett ellenőrizni.",
+  "ender.controller.parameters_unavailable": "Az akcióbeállítások nem érhetők el.",
+  "ender.controller.service_unavailable": "Ehhez a művelethez nem áll rendelkezésre szolgáltatás.",
+  "ender.controller.session_unavailable": "Ehhez az akcióhoz rendelkezésre álló munkamenet szükséges."
+}

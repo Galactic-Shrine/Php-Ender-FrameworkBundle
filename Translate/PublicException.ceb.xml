@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Ang aksyon mao ang wala sa pag-usup sa konteksto.</text>
+  <text key="ender.controller.identity_invalid">Kini nga identity mao ang wala sa verification.</text>
+  <text key="ender.controller.parameters_unavailable">Ang mga aksyon nga mga setting mao ang wala.</text>
+  <text key="ender.controller.service_unavailable">Ang usa ka serbisyo nga mahibalo alang sa niini nga aksyon mao ang wala.</text>
+  <text key="ender.controller.session_unavailable">Ang pagbabayad niini mao ang pagbabayad sa isang session.</text>
+</translations>

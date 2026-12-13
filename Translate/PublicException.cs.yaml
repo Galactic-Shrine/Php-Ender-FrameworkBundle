@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Tato akce není v této souvislosti k dispozici."
+ender.controller.identity_invalid: "Současná identita nemohla být ověřena."
+ender.controller.parameters_unavailable: "Nastavení akce není k dispozici."
+ender.controller.service_unavailable: "Služba potřebná pro tuto akci není k dispozici."
+ender.controller.session_unavailable: "Tato akce vyžaduje dostupné zasedání."

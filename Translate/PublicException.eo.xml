@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">La ago ne estas havebla en tiu kunteksto.</text>
+  <text key="ender.controller.identity_invalid">La nuna identeco ne povus esti konfirmita.</text>
+  <text key="ender.controller.parameters_unavailable">La ago agordoj estas neatingeblaj.</text>
+  <text key="ender.controller.service_unavailable">Servo necesa por tiu ago estas neatingebla.</text>
+  <text key="ender.controller.session_unavailable">Tiu ago postulas haveblan sesion.</text>
+</translations>

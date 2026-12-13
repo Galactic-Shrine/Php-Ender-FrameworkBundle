@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">Yii, yii, yii, yii, yii.</text>
+  <text key="ender.controller.identity_invalid">Digg, digg, digg, digg.</text>
+  <text key="ender.controller.parameters_unavailable">Wolof: Wolof: Wolof: Wolof: Wolof: Wolof: Wolof</text>
+  <text key="ender.controller.service_unavailable">Digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg, digg</text>
+  <text key="ender.controller.session_unavailable">Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag: Saag</text>
+</translations>

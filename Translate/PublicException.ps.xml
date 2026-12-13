@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.controller.context_missing">د عمل په دې زمینه کې د دستیاب نه دي.</text>
+  <text key="ender.controller.identity_invalid">د موجودي هویت د تصدیق نه شي.</text>
+  <text key="ender.controller.parameters_unavailable">د اکشن تنظیمونه نه ده.</text>
+  <text key="ender.controller.service_unavailable">د دې عمل لپاره اړتیا د خدمت نه ده.</text>
+  <text key="ender.controller.session_unavailable">د دې عمل لپاره د موجودو جلسه اړتیا لري.</text>
+</translations>

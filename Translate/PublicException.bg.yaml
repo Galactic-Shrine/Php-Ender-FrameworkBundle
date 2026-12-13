@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Действието не е налично в този контекст."
+ender.controller.identity_invalid: "Настоящата самоличност не може да бъде потвърдена."
+ender.controller.parameters_unavailable: "Настройките за действие не са достъпни."
+ender.controller.service_unavailable: "Не е налична услуга, необходима за това действие."
+ender.controller.session_unavailable: "Това действие изисква свободна сесия."

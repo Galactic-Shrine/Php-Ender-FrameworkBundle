@@ -1,0 +1,5 @@
+ender.controller.context_missing: "Бул контекстте иш-аракет жок."
+ender.controller.identity_invalid: "Учурдагы идентификацияны текшерүү мүмкүн эмес болчу."
+ender.controller.parameters_unavailable: "Иш-аракеттердин чөйрөсү жок."
+ender.controller.service_unavailable: "Бул иш-аракет үчүн зарыл болгон кызмат жеткиликтүү эмес."
+ender.controller.session_unavailable: "Бул иш-аракет үчүн жеткиликтүү сессия талап кылынат."
