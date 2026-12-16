@@ -1,15 +1,41 @@
-# ender/framework-bundle
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Bannière Ender Framework, lettrage argenté et orbite violette" /></p>
 
-Câblage standard Ender via FrameworkFactory et classe de base HTTP **Controller/AbstractController.php**. PHP 8.4+, namespace GalacticShrine\Ender\FrameworkBundle.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Emblème violet d’Ender Framework" /> Galactic Shrine Ender FrameworkBundle</h1>
 
-AbstractController fournit AddFlash, GetFlashes, PeekFlashes, Redirect, RedirectToRoute, GenerateUrl, Render, RenderView, Json, GetParameter, GetRequest, GetSession, GetUser, les helpers d'autorisation, de CSRF et les exceptions HTTP 403/404. Les dépendances métier restent dans le constructeur de chaque contrôleur. RouteLoader fournit automatiquement le contexte de l'action et le libère dans un finally.
+<p align="center"><strong>Nom court</strong> Ender FrameworkBundle<br />
+<strong>Acronyme</strong> G.S.E.F.B.<br />
+<strong>Langage</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 et 8.5<br />
+<strong>Dépôt</strong> Php-Ender-FrameworkBundle<br />
+<strong>Paquet Composer</strong> ender/framework-bundle</p>
 
-Render utilise TemplateRenderer ; WebKernel configure OdysseyTE par défaut. Le bundle ne dépend pas directement du moteur Odyssey. Les flashs utilisent la session de la requête : configurer SessionMiddleware et un stockage persistant pour les redirections entre requêtes.
+<p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
 
-Le guide [CONTROLLERS.md](../Php-Ender-Documentation/CONTROLLERS.md) fournit les signatures, des exemples, la configuration, les limites et le lien de la démonstration.
+<p align="center">
+  <img src="https://img.shields.io/badge/Statut-Alpha-805500?style=flat-square" alt="Statut · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/Licence-BSD--3--Clause-21604A?style=flat-square" alt="Licence · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributeurs"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-Tests depuis Php-Ender-QualityAssurance :
+<p align="center">Ender FrameworkBundle relie les services communs du framework et fournit aux contrôleurs HTTP des méthodes pour rendre une vue, générer une URL et rediriger le visiteur. <a href="GUIDE.md">Guide technique</a>. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
 
-    php vendor/bin/phpunit --configuration phpunit.xml --filter "AbstractControllerTest|StoredControllerTest" --do-not-record-test-run-history
+<h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
 
-Les composants restent indépendants et n'ont pas besoin de ce bundle pour fonctionner seuls.
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-FrameworkBundle/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+<h2 align="center">Licence</h2>
+
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
